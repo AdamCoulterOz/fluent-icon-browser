@@ -1,4 +1,6 @@
 const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const path = require("node:path");
 
 const {
     ICON_RENDER_FIRST_BATCH_SIZE,
@@ -8,6 +10,15 @@ const {
     isWithinRenderContinuationThreshold,
     scheduleDeferredIconCacheWarming,
 } = require("../script.js");
+
+const scriptSource = fs.readFileSync(path.join(__dirname, "..", "script.js"), "utf8");
+const loadIconsSource = scriptSource.match(/async loadIcons\(\) \{([\s\S]*?)\n    \}\n\n    setupEventListeners/);
+assert.ok(loadIconsSource, "loadIcons source should remain identifiable");
+assert.doesNotMatch(
+    loadIconsSource[1],
+    /\bscheduleIconCacheWarming\s*\(\s*payload\s*\)/,
+    "loading the catalogue must not schedule speculative icon-cache warming"
+);
 
 const icons = Array.from({ length: 250 }, (_, index) => ({ name: `icon-${index}` }));
 const firstBatch = getProgressiveRenderBatch(icons, 0, ICON_RENDER_FIRST_BATCH_SIZE);

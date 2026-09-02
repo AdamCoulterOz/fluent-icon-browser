@@ -1,5 +1,9 @@
 # History
 
+## 2026-09-02: Remove Speculative Startup Icon Warming
+
+- Stopped `loadIcons` from scheduling the 96-icon speculative cache warm so first visible previews do not compete with background `raw.githubusercontent.com` fetches. Deferred warming helpers and normal demand-driven service-worker caching remain available.
+
 ## 2026-09-01: Make Large Gallery Rendering Demand-Driven
 
 - The 2,975-card one-task/full-mask population caused multi-second to tens-of-seconds interaction stalls. Replaced it with demand-driven, cancellable rendering; static, deep-link, catalogue, and source behavior are unchanged.

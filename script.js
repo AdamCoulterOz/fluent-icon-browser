@@ -431,7 +431,6 @@ class IconBrowser {
             const normalized = this.normalizePayload(payload);
             this.iconSets = normalized.sets;
             this.setAliases = normalized.setAliases;
-            scheduleIconCacheWarming(payload);
 
             const availableSetKeys = Object.keys(this.iconSets);
             const preferredSet = normalized.defaultSet;

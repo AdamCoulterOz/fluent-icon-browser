@@ -94,7 +94,7 @@ The UI loads `icon-data.json` at runtime and provides:
 - every component supplied by `react-icons-mdl2-branded` contributes the searchable `branded` metaphor to its generated family
 - performance improvements for large result sets:
   - icon metadata remains loaded up front; the browser renders only the current visible results after search, group, and style filtering, mounts a bounded first batch, and appends additional ordered batches through a viewport-end continuation sentinel as the user nears them
-  - stale rendering work is cancelled when the set, search, group, style, or theme changes; cache warming is deferred until idle with a short timeout fallback
+  - stale rendering work is cancelled when the set, search, group, style, or theme changes; startup does not schedule speculative icon-cache warming, leaving source SVG caching demand-driven
   - counts still describe all matching families, while deep links resolve and open without waiting for full catalogue materialization
   - search input is debounced and icons are pre-indexed per set for faster filtering
 
@@ -174,7 +174,7 @@ The UI loads `icon-data.json` at runtime and provides:
 - `icon-data.json` is committed so Pages can serve immediately.
 - Sync workflow uses sparse checkout of upstream `assets/` for efficiency.
 - Fluent icon SVG payloads are loaded from `raw.githubusercontent.com` URLs pinned to upstream SHA instead of being embedded in `icon-data.json`.
-- The service worker may retain opaque cross-origin SVG responses for image previews, but copy/download fetches require readable CORS responses; opaque cache entries are bypassed and replaced for those requests, and background cache warming explicitly requests CORS-readable SVGs.
+- The service worker may retain opaque cross-origin SVG responses for image previews, but copy/download fetches require readable CORS responses; opaque cache entries are bypassed and replaced for those requests, and any explicit cache warming requests CORS-readable SVGs.
 - Fluent preview/download URLs intentionally avoid jsDelivr because browser image requests for some pinned SVG assets returned intermittent `403` responses.
 - Segoe icons are sourced from both upstream component packages and retain legacy extracted inline render data with source links in the generated index. A future migration should preserve existing deep links while replacing that representation with a source-owner runtime resolver; new federated collections do not retain upstream SVG payloads.
 - Branded MDL2 components remain part of the `segoe` icon set rather than a separate UI set; `branded` is a searchable metaphor/tag and the upstream branded-assets license remains applicable.
