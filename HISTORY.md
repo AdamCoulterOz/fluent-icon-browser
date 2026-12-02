@@ -1,5 +1,10 @@
 # History
 
+## 2026-12-02: Gate Pages Packaging on Repository Tests
+
+- Pinned the Pages release job to Node 24 and Python 3.12, and made every JavaScript `tests/*.test.js` file plus Python `unittest` discovery mandatory before artifact construction. The legacy-only `svgpathtools` requirement is not installed during release.
+- JavaScript fails the release directly, while Python still runs after a JavaScript failure when Python setup succeeds; either failure blocks packaging and deployment. The JavaScript glob is configured to fail when it matches no tests.
+
 ## 2026-11-20: Preserve Native Safari CORS for Remote Resolver Fetches
 
 - Excluded cross-origin `GET` requests with `mode: "cors"`, `credentials: "omit"`, and an empty destination from the service worker's `respondWith` routing. This lets Safari perform the resolver's public CORS requests natively after it rejected the worker-managed Azure Portal Dynamic-module fetch with `TypeError: Load failed`.

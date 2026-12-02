@@ -44,7 +44,7 @@ The `icon` parameter identifies a visible canonical family. A known folded/non-c
 - The static page loads the committed index, renders the default set, then resolves an optional deep link.
 - Runtime fetches commit-pinned source SVGs or digest-bound archive entries as needed. GCP fetches the same-origin Pages archive produced during deployment; all other browser and service-worker caching is local browser state and does not rehost upstream assets in the repository.
 - Copy/download uses browser clipboard/download facilities. The optional output transforms apply to both actions where the source capability permits them; the bounding-box preference lasts only for the browser-tab session.
-- Sync may regenerate and commit the index/source metadata. The two writers serialize on the default branch without canceling in-progress work; a failed candidate or no-op leaves the prior committed snapshot intact. Pages deploys the committed static site after pushes, successful sync, and scheduled repair runs.
+- Sync may regenerate and commit the index/source metadata. The two writers serialize on the default branch without canceling in-progress work; a failed candidate or no-op leaves the prior committed snapshot intact. Pages deploys the committed static site after pushes, successful sync, and scheduled repair runs only when the checked-out revision passes every JavaScript `tests/*.test.js` file and Python `unittest` discovery under the release runtimes.
 
 ## Anti-Goals
 

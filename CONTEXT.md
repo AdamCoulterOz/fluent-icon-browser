@@ -166,7 +166,8 @@ The UI loads `icon-data.json` at runtime and provides:
   - runs on pushes to `main`
   - runs after successful `Sync Non-GCP Icon Indexes` or `Sync Google Cloud Console Icons` completions on `main`
   - runs daily as a repair path for transient GitHub Pages or Actions failures
-  - builds and deploys in a single job to avoid a second hosted-runner allocation between artifact upload and Pages deployment; `version.json` records the SHA actually checked out for the artifact
+  - pins Node 24 and Python 3.12, then gates packaging on all `tests/*.test.js` and Python `unittest` discovery; Python still runs after a JavaScript failure when its setup succeeds, and a missing JavaScript test glob fails the run
+  - builds and deploys in a single job after those gates to avoid a second hosted-runner allocation between artifact upload and Pages deployment; `version.json` records the SHA actually checked out for the tested artifact
   - deploys static site to GitHub Pages
   - public site URL: `https://adamcoulteroz.github.io/fluent-icon-browser/`
 

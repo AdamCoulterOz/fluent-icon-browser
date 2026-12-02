@@ -37,6 +37,28 @@ jobs:
         with:
           ref: main
 
+      - name: Setup Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: 24
+
+      - name: Setup Python
+        id: python_setup
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Run JavaScript tests
+        shell: bash
+        run: |
+          set -euo pipefail
+          shopt -s failglob
+          node --test tests/*.test.js
+
+      - name: Run Python tests
+        if: ${{ !cancelled() && steps.python_setup.outcome == 'success' }}
+        run: python -m unittest discover -s tests -p 'test_*.py'
+
       - name: Setup Pages
         uses: actions/configure-pages@v6
 
