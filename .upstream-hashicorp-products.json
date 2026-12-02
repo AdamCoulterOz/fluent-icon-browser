@@ -2,9 +2,9 @@
   "source": "hashicorp/design-system/packages/flight-icons (Products)",
   "repositoryUrl": "https://github.com/hashicorp/design-system",
   "packagePath": "packages/flight-icons",
-  "commit": "238aa433d9aaaae71733b93e36b7daef6fe11550",
-  "packageVersion": "5.1.0",
-  "contentSha256": "d84475851bd77c0fe23553d8001b03f43824e989c5546ce682a40e805541874b",
+  "commit": "2ac10177e7a796e015cda5798ca15a0bf5cd6136",
+  "packageVersion": "5.3.0",
+  "contentSha256": "d31d772c46e1ce73ed08fb7ed310de975f12fe9de81b74d2a289393790fc59d6",
   "includedCategories": [
     "Products"
   ],

@@ -1,5 +1,16 @@
 # History
 
+## 2026-11-20: Preserve Native Safari CORS for Remote Resolver Fetches
+
+- Excluded cross-origin `GET` requests with `mode: "cors"`, `credentials: "omit"`, and an empty destination from the service worker's `respondWith` routing. This lets Safari perform the resolver's public CORS requests natively after it rejected the worker-managed Azure Portal Dynamic-module fetch with `TypeError: Load failed`.
+- Kept resolver digest verification, SVG sanitization, and in-memory demand caching unchanged. Same-origin Google Cloud archive resolution and ordinary direct image/cache routes remain service-worker managed; advanced the app-shell generation so installed clients receive the route change.
+
+## 2026-11-20: Split Google Cloud Console Sync From Other Icon Sources
+
+- Separated the Google Cloud route-map/module import into its own scheduled/manual writer. The non-GCP sync no longer contacts Google and composes fresh collections with the exact committed GCP set; the GCP writer replaces only that projected set and its validated SVG-only tree.
+- Both writers serialize against `main` with GitHub Actions' bounded FIFO queue and finite job timeouts, check out current `main` after acquiring the writer slot, and skip scheduled rebuilds when their inputs have not changed. The Google importer skips interpolated and fragmentary SVG templates, strictly validates complete literal SVGs, and rejects a materially smaller candidate before publication. Pages now deploys independently after either successful sync and records its checked-out artifact SHA.
+- Retained the literal-SVG boundary, deep-link/set schema, GCP archive/index digest verification, and existing picker order.
+
 ## 2026-09-02: Remove Speculative Startup Icon Warming
 
 - Stopped `loadIcons` from scheduling the 96-icon speculative cache warm so first visible previews do not compete with background `raw.githubusercontent.com` fetches. Deferred warming helpers and normal demand-driven service-worker caching remain available.
