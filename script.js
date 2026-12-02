@@ -204,6 +204,20 @@ function shouldDismissIconPanelFromPointerDown({
     );
 }
 
+function shouldDismissIconPanelFromSwipe({ axis, deltaX, deltaY, velocityY }) {
+    return axis === "vertical" &&
+        deltaY > Math.abs(deltaX) * 1.1 &&
+        (deltaY >= 72 || (deltaY >= 24 && velocityY >= 0.5));
+}
+
+function getPanelSwipeAxis(axis, absoluteX, absoluteY) {
+    if (axis || Math.max(absoluteX, absoluteY) < 4) {
+        return axis;
+    }
+
+    return absoluteY > absoluteX ? "vertical" : "horizontal";
+}
+
 function getProgressiveRenderBatch(icons, offset, batchSize) {
     const start = Math.max(0, Number(offset) || 0);
     const size = Math.max(1, Number(batchSize) || 1);
@@ -682,9 +696,7 @@ class IconBrowser {
 
                     event.preventDefault();
 
-                    if (!gesture.axis && Math.max(absoluteX, absoluteY) >= 4) {
-                        gesture.axis = absoluteY > absoluteX ? "vertical" : "horizontal";
-                    }
+                    gesture.axis = getPanelSwipeAxis(gesture.axis, absoluteX, absoluteY);
 
                     if (gesture.axis === "horizontal") {
                         if (gesture.horizontalScroller) {
@@ -723,10 +735,12 @@ class IconBrowser {
                     const deltaY = touch.clientY - gesture.startY;
                     const elapsed = Math.max(1, performance.now() - gesture.startTime);
                     const velocityY = deltaY / elapsed;
-                    const isDownwardSwipe =
-                        gesture.axis === "vertical" &&
-                        deltaY > Math.abs(deltaX) * 1.1 &&
-                        (deltaY >= 72 || (deltaY >= 24 && velocityY >= 0.5));
+                    const isDownwardSwipe = shouldDismissIconPanelFromSwipe({
+                        axis: gesture.axis,
+                        deltaX,
+                        deltaY,
+                        velocityY,
+                    });
 
                     this.panelSwipeGesture = null;
                     if (isDownwardSwipe) {
@@ -3022,6 +3036,7 @@ if (typeof module !== "undefined" && module.exports) {
         getIconMetaphors,
         getIconSearchParts,
         getIconSearchTerms,
+        getPanelSwipeAxis,
         isThemeColorPaint,
         matchesIconGroup,
         hasColorPreservingVariant,
@@ -3035,6 +3050,7 @@ if (typeof module !== "undefined" && module.exports) {
         resolveIconSetEntry,
         sourceAllowsTransform,
         shouldDismissIconPanelFromPointerDown,
+        shouldDismissIconPanelFromSwipe,
         variantPreservesSourceColors,
     };
 }
