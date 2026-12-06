@@ -2,9 +2,9 @@
   "source": "hashicorp/design-system/packages/flight-icons",
   "repositoryUrl": "https://github.com/hashicorp/design-system",
   "packagePath": "packages/flight-icons",
-  "commit": "2ac10177e7a796e015cda5798ca15a0bf5cd6136",
+  "commit": "04a90432cc243b0078ac15871a2463996895a151",
   "packageVersion": "5.3.0",
-  "contentSha256": "542bb0a624a9c2ef17313ddf063350e29d4e50897d0b4646628720cf5cf07e3c",
+  "contentSha256": "70119758a2f9f131eda61f6a519f075a389179bb10e2359db7a88b68a03dcbf6",
   "includedCategories": [
     "Animated",
     "Arrows",
