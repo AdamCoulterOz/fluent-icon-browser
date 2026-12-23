@@ -1,6 +1,6 @@
 {
   "format": "gcp-console-svg-archive-v1",
-  "iconCount": 7640,
+  "iconCount": 7618,
   "icons": [
     {
       "dataIconName": null,
@@ -4151,166 +4151,6 @@
       "path": "icons/ai-chat/template-97b7910bbd119b5f9ce6f578544ba500f73f59ba01a9607382238c89dcb4e0eb-22.svg",
       "sha256": "164becba617ec84532d3f7ffbffc1428175027ba101fd72a298404a48195f23f",
       "templateIndex": 22
-    },
-    {
-      "dataIconName": "aiDeleteIcon",
-      "extension": "ai_chat",
-      "module": "AichatMicroUi",
-      "moduleId": "ai-chat",
-      "name": "template-31579e8b40b4e385f1880f1881dc80dd739cdabcb8d54465c8f02a9feacc56f8-23",
-      "path": "icons/ai-chat/template-31579e8b40b4e385f1880f1881dc80dd739cdabcb8d54465c8f02a9feacc56f8-23.svg",
-      "sha256": "edac571e8bc335f7cf6ac1529d23343f4b00ea2b4ed1687ec7e0d98ccb4de921",
-      "templateIndex": 23
-    },
-    {
-      "dataIconName": "aiEditIcon",
-      "extension": "ai_chat",
-      "module": "AichatMicroUi",
-      "moduleId": "ai-chat",
-      "name": "template-a511f7fc30e514d9277109adb70708ab3de4aef246ca3966c101d8718cd57f19-24",
-      "path": "icons/ai-chat/template-a511f7fc30e514d9277109adb70708ab3de4aef246ca3966c101d8718cd57f19-24.svg",
-      "sha256": "3fbcd45bacbb24cdb5804379a8a303cbc871e94c2af7f9df7c671c72968f0b61",
-      "templateIndex": 24
-    },
-    {
-      "dataIconName": "chatBubbleOutlineIcon",
-      "extension": "ai_chat",
-      "module": "AichatMicroUi",
-      "moduleId": "ai-chat",
-      "name": "template-3e280071443f48df81851560567e156176589fff40d1bdb5e128c8a278765781-25",
-      "path": "icons/ai-chat/template-3e280071443f48df81851560567e156176589fff40d1bdb5e128c8a278765781-25.svg",
-      "sha256": "14b08b8ea3883007fae27c9f7b35ae6edc3ef7dd5ed69957f4280b88eb2e24f6",
-      "templateIndex": 25
-    },
-    {
-      "dataIconName": "deleteOutlineIcon",
-      "extension": "ai_chat",
-      "module": "AichatMicroUi",
-      "moduleId": "ai-chat",
-      "name": "template-10a90071ffb854c95593fa3ff36260d59a2ffb5ca0c105a684e2eee36a9734de-26",
-      "path": "icons/ai-chat/template-10a90071ffb854c95593fa3ff36260d59a2ffb5ca0c105a684e2eee36a9734de-26.svg",
-      "sha256": "86527dc7d772dea6c624dcb09293435af61ada0ca38cf5b3a7237f9908f82725",
-      "templateIndex": 26
-    },
-    {
-      "dataIconName": "editOutlineIcon",
-      "extension": "ai_chat",
-      "module": "AichatMicroUi",
-      "moduleId": "ai-chat",
-      "name": "template-39434381ecb4afdf855ec11d02666c6fb7e089b1a9e741acd8e1162c1e17171a-27",
-      "path": "icons/ai-chat/template-39434381ecb4afdf855ec11d02666c6fb7e089b1a9e741acd8e1162c1e17171a-27.svg",
-      "sha256": "ca4ab2edfcd5670ef46e80dfecb394ed0c819562d89b61d7ed0b1d4724706095",
-      "templateIndex": 27
-    },
-    {
-      "dataIconName": "moreIcon",
-      "extension": "ai_chat",
-      "module": "AichatMicroUi",
-      "moduleId": "ai-chat",
-      "name": "template-94112f22b95e526824a9777b458b9fc8677f81dc19b84825b65b77d0b8fbe10a-28",
-      "path": "icons/ai-chat/template-94112f22b95e526824a9777b458b9fc8677f81dc19b84825b65b77d0b8fbe10a-28.svg",
-      "sha256": "019a60afd6d64a662e03b267c9fea461ad04eb15e8c2a443c8cb02293127ccb5",
-      "templateIndex": 28
-    },
-    {
-      "dataIconName": "starIcon",
-      "extension": "ai_chat",
-      "module": "AichatMicroUi",
-      "moduleId": "ai-chat",
-      "name": "template-aaf98f2c4d6f57b32f51369cea23b09757dcddc45d6c06742a5c27c4b8eaac9c-29",
-      "path": "icons/ai-chat/template-aaf98f2c4d6f57b32f51369cea23b09757dcddc45d6c06742a5c27c4b8eaac9c-29.svg",
-      "sha256": "267a27354f25c5bc26990f61974745107f67901adec213aee83b8e12cff3c983",
-      "templateIndex": 29
-    },
-    {
-      "dataIconName": "starIcon",
-      "extension": "ai_chat",
-      "module": "AichatMicroUi",
-      "moduleId": "ai-chat",
-      "name": "template-aaf98f2c4d6f57b32f51369cea23b09757dcddc45d6c06742a5c27c4b8eaac9c-30",
-      "path": "icons/ai-chat/template-aaf98f2c4d6f57b32f51369cea23b09757dcddc45d6c06742a5c27c4b8eaac9c-30.svg",
-      "sha256": "bb9348e64739f1f9a740684c37d29a5fa6c4569bfc23e0b6e6da729fe28bfd37",
-      "templateIndex": 30
-    },
-    {
-      "dataIconName": "shieldSparkIcon",
-      "extension": "ai_chat",
-      "module": "AichatMicroUi",
-      "moduleId": "ai-chat",
-      "name": "template-b64e65dba78f53712ac165edba035621da6767807ac629359cd81cd70c1a1aa0-31",
-      "path": "icons/ai-chat/template-b64e65dba78f53712ac165edba035621da6767807ac629359cd81cd70c1a1aa0-31.svg",
-      "sha256": "eaaba72420f5b63e756e3b69d51486ef8f209e8cdaffaebb59b93ab16ff97a77",
-      "templateIndex": 31
-    },
-    {
-      "dataIconName": "addIcon",
-      "extension": "ai_chat",
-      "module": "AichatMicroUi",
-      "moduleId": "ai-chat",
-      "name": "template-006141e673f2ee4020bb10496d53cf1cf5ed26ee8ac4af3e733fdef1e2a12195-32",
-      "path": "icons/ai-chat/template-006141e673f2ee4020bb10496d53cf1cf5ed26ee8ac4af3e733fdef1e2a12195-32.svg",
-      "sha256": "fd4b53647e0102c1abb09a90a6ed6e52028bf1638a598cfa5fc7f9f49ea54221",
-      "templateIndex": 32
-    },
-    {
-      "dataIconName": "chatIcon",
-      "extension": "ai_chat",
-      "module": "AichatMicroUi",
-      "moduleId": "ai-chat",
-      "name": "template-f1d2b86cb3fcd1d09bd4823f29911b57d2b7073cf310e09a070db639f3369f64-33",
-      "path": "icons/ai-chat/template-f1d2b86cb3fcd1d09bd4823f29911b57d2b7073cf310e09a070db639f3369f64-33.svg",
-      "sha256": "505365c3d876bcdf0cdbdffd7843bca943de6b0889bd101cabedbc139b807ce9",
-      "templateIndex": 33
-    },
-    {
-      "dataIconName": "dashboardIcon",
-      "extension": "ai_chat",
-      "module": "AichatMicroUi",
-      "moduleId": "ai-chat",
-      "name": "template-ec69430fd96f9fad87401505995b311a52494bc9765995f519f8c5e0d2751542-34",
-      "path": "icons/ai-chat/template-ec69430fd96f9fad87401505995b311a52494bc9765995f519f8c5e0d2751542-34.svg",
-      "sha256": "b8217d03fc7eafaf124d8a4444a956c29262dc201faf228bfd3f118c5308da10",
-      "templateIndex": 34
-    },
-    {
-      "dataIconName": "homeIcon",
-      "extension": "ai_chat",
-      "module": "AichatMicroUi",
-      "moduleId": "ai-chat",
-      "name": "template-852760d6557bf1b22b455778ac699d3db498590e13de066d0fb80832da96121f-35",
-      "path": "icons/ai-chat/template-852760d6557bf1b22b455778ac699d3db498590e13de066d0fb80832da96121f-35.svg",
-      "sha256": "731e251e1c0ce23ba704526f835643e3e571af8861becf3f7a1f1e939af18d95",
-      "templateIndex": 35
-    },
-    {
-      "dataIconName": "homeStorageIcon",
-      "extension": "ai_chat",
-      "module": "AichatMicroUi",
-      "moduleId": "ai-chat",
-      "name": "template-5f2bf1187cca7a5073635359a10606d4b8edebfa28a3ac219ce81fc9e10cd914-36",
-      "path": "icons/ai-chat/template-5f2bf1187cca7a5073635359a10606d4b8edebfa28a3ac219ce81fc9e10cd914-36.svg",
-      "sha256": "be4cb8ac3a1c75c8f502cd1b13e3c34335b2160ceed488ca6d6fa5eb715f90c8",
-      "templateIndex": 36
-    },
-    {
-      "dataIconName": "interestsIcon",
-      "extension": "ai_chat",
-      "module": "AichatMicroUi",
-      "moduleId": "ai-chat",
-      "name": "template-7417d2c02de0dbe1e9cdbfb90b46447c924163d932333388f1abfe2742e49940-37",
-      "path": "icons/ai-chat/template-7417d2c02de0dbe1e9cdbfb90b46447c924163d932333388f1abfe2742e49940-37.svg",
-      "sha256": "c1f21ad6c9aec1e395b0660e9041a3d6c45595f31437d45cb63b1d3a31ceb1ef",
-      "templateIndex": 37
-    },
-    {
-      "dataIconName": "robot2Icon",
-      "extension": "ai_chat",
-      "module": "AichatMicroUi",
-      "moduleId": "ai-chat",
-      "name": "template-ed8b3716971874aa64cf41dff4e633d14ed6b251b7277a57f593aec0e6180d6b-38",
-      "path": "icons/ai-chat/template-ed8b3716971874aa64cf41dff4e633d14ed6b251b7277a57f593aec0e6180d6b-38.svg",
-      "sha256": "136059f53623a7b9b1fe83e257d429be4e49ea049fefe1214d703351cc5f181f",
-      "templateIndex": 38
     },
     {
       "dataIconName": null,
@@ -11553,6 +11393,16 @@
       "templateIndex": 26
     },
     {
+      "dataIconName": "searchIcon",
+      "extension": "asset_inventory",
+      "module": "AssetInventoryMicroUi",
+      "moduleId": "asset-inventory",
+      "name": "template-aaa333281d963c59ceb4ba68ca6d04e8b9f46488054685a2d735cff08769f50e-27",
+      "path": "icons/asset-inventory/template-aaa333281d963c59ceb4ba68ca6d04e8b9f46488054685a2d735cff08769f50e-27.svg",
+      "sha256": "b22a02e0f7b22bbb8eb2e0b9588f91f22113d76feaac425afeb9fcbac39f997b",
+      "templateIndex": 27
+    },
+    {
       "dataIconName": null,
       "extension": "assurant",
       "module": "AssurantMicroUi",
@@ -16973,64 +16823,74 @@
       "templateIndex": 36
     },
     {
+      "dataIconName": "searchIcon",
+      "extension": "binary_authorization",
+      "module": "BinaryAuthorizationMicroUi",
+      "moduleId": "binary-authorization",
+      "name": "template-aaa333281d963c59ceb4ba68ca6d04e8b9f46488054685a2d735cff08769f50e-37",
+      "path": "icons/binary-authorization/template-aaa333281d963c59ceb4ba68ca6d04e8b9f46488054685a2d735cff08769f50e-37.svg",
+      "sha256": "b22a02e0f7b22bbb8eb2e0b9588f91f22113d76feaac425afeb9fcbac39f997b",
+      "templateIndex": 37
+    },
+    {
       "dataIconName": "aiCopyIcon",
       "extension": "binary_authorization",
       "module": "BinaryAuthorizationMicroUi",
       "moduleId": "binary-authorization",
-      "name": "template-2a7ecdf21ecc6f2f2c9b60c5fbc712929badd454cd93be143571eb131c905399-37",
-      "path": "icons/binary-authorization/template-2a7ecdf21ecc6f2f2c9b60c5fbc712929badd454cd93be143571eb131c905399-37.svg",
+      "name": "template-2a7ecdf21ecc6f2f2c9b60c5fbc712929badd454cd93be143571eb131c905399-38",
+      "path": "icons/binary-authorization/template-2a7ecdf21ecc6f2f2c9b60c5fbc712929badd454cd93be143571eb131c905399-38.svg",
       "sha256": "f4aea49d61ec2ae8436a7a43c8337d094d7348a02875d62b5e471b48707d1d61",
-      "templateIndex": 37
+      "templateIndex": 38
     },
     {
       "dataIconName": "linkIcon",
       "extension": "binary_authorization",
       "module": "BinaryAuthorizationMicroUi",
       "moduleId": "binary-authorization",
-      "name": "template-59bbdc219731ebacec422433b6a6c9cdeec4f76ae036e91542da5240f0fc09fa-38",
-      "path": "icons/binary-authorization/template-59bbdc219731ebacec422433b6a6c9cdeec4f76ae036e91542da5240f0fc09fa-38.svg",
+      "name": "template-59bbdc219731ebacec422433b6a6c9cdeec4f76ae036e91542da5240f0fc09fa-39",
+      "path": "icons/binary-authorization/template-59bbdc219731ebacec422433b6a6c9cdeec4f76ae036e91542da5240f0fc09fa-39.svg",
       "sha256": "b5af826517da504bb8c5eb630edb54d4b780ebd735b6160bf98b8bdfa471ff10",
-      "templateIndex": 38
+      "templateIndex": 39
     },
     {
       "dataIconName": "aiCopyIcon",
       "extension": "binary_authorization",
       "module": "BinaryAuthorizationMicroUi",
       "moduleId": "binary-authorization",
-      "name": "template-2a7ecdf21ecc6f2f2c9b60c5fbc712929badd454cd93be143571eb131c905399-39",
-      "path": "icons/binary-authorization/template-2a7ecdf21ecc6f2f2c9b60c5fbc712929badd454cd93be143571eb131c905399-39.svg",
+      "name": "template-2a7ecdf21ecc6f2f2c9b60c5fbc712929badd454cd93be143571eb131c905399-40",
+      "path": "icons/binary-authorization/template-2a7ecdf21ecc6f2f2c9b60c5fbc712929badd454cd93be143571eb131c905399-40.svg",
       "sha256": "f949c47108a2e892400f8d7691221c88441693188930b674ce59be5be565e125",
-      "templateIndex": 39
+      "templateIndex": 40
     },
     {
       "dataIconName": "copyIcon",
       "extension": "binary_authorization",
       "module": "BinaryAuthorizationMicroUi",
       "moduleId": "binary-authorization",
-      "name": "template-4d0b11e2be59c2525b2f6745cb912e0a36e7b7dbec6292d1e7e2c828ed2e0972-40",
-      "path": "icons/binary-authorization/template-4d0b11e2be59c2525b2f6745cb912e0a36e7b7dbec6292d1e7e2c828ed2e0972-40.svg",
+      "name": "template-4d0b11e2be59c2525b2f6745cb912e0a36e7b7dbec6292d1e7e2c828ed2e0972-41",
+      "path": "icons/binary-authorization/template-4d0b11e2be59c2525b2f6745cb912e0a36e7b7dbec6292d1e7e2c828ed2e0972-41.svg",
       "sha256": "64a16ef49dd96f5b280cacdeca3938490098e732e85c9acc7e1357ed7f6dd30e",
-      "templateIndex": 40
+      "templateIndex": 41
     },
     {
       "dataIconName": "linkIcon",
       "extension": "binary_authorization",
       "module": "BinaryAuthorizationMicroUi",
       "moduleId": "binary-authorization",
-      "name": "template-59bbdc219731ebacec422433b6a6c9cdeec4f76ae036e91542da5240f0fc09fa-41",
-      "path": "icons/binary-authorization/template-59bbdc219731ebacec422433b6a6c9cdeec4f76ae036e91542da5240f0fc09fa-41.svg",
+      "name": "template-59bbdc219731ebacec422433b6a6c9cdeec4f76ae036e91542da5240f0fc09fa-42",
+      "path": "icons/binary-authorization/template-59bbdc219731ebacec422433b6a6c9cdeec4f76ae036e91542da5240f0fc09fa-42.svg",
       "sha256": "93f1afa58c7a64496da67a0564c75a6b9cf8da58fc4efb541ad3252f83320f82",
-      "templateIndex": 41
+      "templateIndex": 42
     },
     {
       "dataIconName": "arrowBackIcon",
       "extension": "binary_authorization",
       "module": "BinaryAuthorizationMicroUi",
       "moduleId": "binary-authorization",
-      "name": "template-3ceda404a34624106dde6d7b1b2e27a88b006164999440dc64bbe22348be50de-42",
-      "path": "icons/binary-authorization/template-3ceda404a34624106dde6d7b1b2e27a88b006164999440dc64bbe22348be50de-42.svg",
+      "name": "template-3ceda404a34624106dde6d7b1b2e27a88b006164999440dc64bbe22348be50de-43",
+      "path": "icons/binary-authorization/template-3ceda404a34624106dde6d7b1b2e27a88b006164999440dc64bbe22348be50de-43.svg",
       "sha256": "49c20790adda2726391a8fa1cfd58c350933cfdf5157144a4b3ece4f153e5445",
-      "templateIndex": 42
+      "templateIndex": 43
     },
     {
       "dataIconName": null,
@@ -22761,6 +22621,46 @@
       "path": "icons/cloud-datastream/template-094e7f6101e86e55f2801a93efc455e42eaf35294305c9cef09a7486c84070d0-18.svg",
       "sha256": "da922a3173a586bf922a81e502cae1b78d4fe3e8ca6134da34ea7ba66071af94",
       "templateIndex": 18
+    },
+    {
+      "dataIconName": "copyIcon",
+      "extension": "cloud_datastream",
+      "module": "CloudDatastreamMicroUi",
+      "moduleId": "cloud-datastream",
+      "name": "template-4d0b11e2be59c2525b2f6745cb912e0a36e7b7dbec6292d1e7e2c828ed2e0972-19",
+      "path": "icons/cloud-datastream/template-4d0b11e2be59c2525b2f6745cb912e0a36e7b7dbec6292d1e7e2c828ed2e0972-19.svg",
+      "sha256": "765ba7f10084ac197674544a4d688b84e96b05fc1c7a2b86e7133c100c2cd11c",
+      "templateIndex": 19
+    },
+    {
+      "dataIconName": "downIcon",
+      "extension": "cloud_datastream",
+      "module": "CloudDatastreamMicroUi",
+      "moduleId": "cloud-datastream",
+      "name": "template-304b3124cf7b0216622f9f043dab271c779203aff2762dfc9870cb7b81debe21-20",
+      "path": "icons/cloud-datastream/template-304b3124cf7b0216622f9f043dab271c779203aff2762dfc9870cb7b81debe21-20.svg",
+      "sha256": "775bbe3a08b199bca08f3de158d81e31879a2e355c22d7beac2b8682406f8cd7",
+      "templateIndex": 20
+    },
+    {
+      "dataIconName": "upIcon",
+      "extension": "cloud_datastream",
+      "module": "CloudDatastreamMicroUi",
+      "moduleId": "cloud-datastream",
+      "name": "template-428988c4ed8e1fa2c4717efefeda8c09a7e2c6c90611d0e59f121208fadf6153-21",
+      "path": "icons/cloud-datastream/template-428988c4ed8e1fa2c4717efefeda8c09a7e2c6c90611d0e59f121208fadf6153-21.svg",
+      "sha256": "e984879f66abd5ff09e4b7471991dd47555f69a87ae09f1e8d2f8dd07885e151",
+      "templateIndex": 21
+    },
+    {
+      "dataIconName": "chatSparkIcon",
+      "extension": "cloud_datastream",
+      "module": "CloudDatastreamMicroUi",
+      "moduleId": "cloud-datastream",
+      "name": "template-97b7910bbd119b5f9ce6f578544ba500f73f59ba01a9607382238c89dcb4e0eb-22",
+      "path": "icons/cloud-datastream/template-97b7910bbd119b5f9ce6f578544ba500f73f59ba01a9607382238c89dcb4e0eb-22.svg",
+      "sha256": "164becba617ec84532d3f7ffbffc1428175027ba101fd72a298404a48195f23f",
+      "templateIndex": 22
     },
     {
       "dataIconName": null,
@@ -32013,54 +31913,64 @@
       "templateIndex": 37
     },
     {
+      "dataIconName": "searchIcon",
+      "extension": "data_loss_prevention",
+      "module": "DataLossPreventionMicroUi",
+      "moduleId": "data-loss-prevention",
+      "name": "template-aaa333281d963c59ceb4ba68ca6d04e8b9f46488054685a2d735cff08769f50e-38",
+      "path": "icons/data-loss-prevention/template-aaa333281d963c59ceb4ba68ca6d04e8b9f46488054685a2d735cff08769f50e-38.svg",
+      "sha256": "b22a02e0f7b22bbb8eb2e0b9588f91f22113d76feaac425afeb9fcbac39f997b",
+      "templateIndex": 38
+    },
+    {
       "dataIconName": "awsIcon",
       "extension": "data_loss_prevention",
       "module": "DataLossPreventionMicroUi",
       "moduleId": "data-loss-prevention",
-      "name": "template-a228a3d85a1a26f18e8a664e7227fcaed11ff0f663770a0b8904a611f809f7b2-38",
-      "path": "icons/data-loss-prevention/template-a228a3d85a1a26f18e8a664e7227fcaed11ff0f663770a0b8904a611f809f7b2-38.svg",
+      "name": "template-a228a3d85a1a26f18e8a664e7227fcaed11ff0f663770a0b8904a611f809f7b2-39",
+      "path": "icons/data-loss-prevention/template-a228a3d85a1a26f18e8a664e7227fcaed11ff0f663770a0b8904a611f809f7b2-39.svg",
       "sha256": "af6adaeccff43e23007d48e238e641c1e78d7fed5d33e330ea63b7e93b3ff069",
-      "templateIndex": 38
+      "templateIndex": 39
     },
     {
       "dataIconName": "awsAccountIcon",
       "extension": "data_loss_prevention",
       "module": "DataLossPreventionMicroUi",
       "moduleId": "data-loss-prevention",
-      "name": "template-8b22037acb7ca7958f87e627a638c119546e4f0d0c6a04d6fa55ad191baeb404-39",
-      "path": "icons/data-loss-prevention/template-8b22037acb7ca7958f87e627a638c119546e4f0d0c6a04d6fa55ad191baeb404-39.svg",
+      "name": "template-8b22037acb7ca7958f87e627a638c119546e4f0d0c6a04d6fa55ad191baeb404-40",
+      "path": "icons/data-loss-prevention/template-8b22037acb7ca7958f87e627a638c119546e4f0d0c6a04d6fa55ad191baeb404-40.svg",
       "sha256": "3701db72baeeb5d90c2dd6a60024bf5edc80a2114261107513b214608f77f1f7",
-      "templateIndex": 39
+      "templateIndex": 40
     },
     {
       "dataIconName": "azureManagementGroupIcon",
       "extension": "data_loss_prevention",
       "module": "DataLossPreventionMicroUi",
       "moduleId": "data-loss-prevention",
-      "name": "template-3fd4c0e51b89264d192af0fdcf9ce864cfaf66156061f303e2f8fef27c1edb1d-40",
-      "path": "icons/data-loss-prevention/template-3fd4c0e51b89264d192af0fdcf9ce864cfaf66156061f303e2f8fef27c1edb1d-40.svg",
+      "name": "template-3fd4c0e51b89264d192af0fdcf9ce864cfaf66156061f303e2f8fef27c1edb1d-41",
+      "path": "icons/data-loss-prevention/template-3fd4c0e51b89264d192af0fdcf9ce864cfaf66156061f303e2f8fef27c1edb1d-41.svg",
       "sha256": "31b265e1914632dc6234811222704d49696d0043051c56e62659990e0372d33c",
-      "templateIndex": 40
+      "templateIndex": 41
     },
     {
       "dataIconName": "azureResourceGroupIcon",
       "extension": "data_loss_prevention",
       "module": "DataLossPreventionMicroUi",
       "moduleId": "data-loss-prevention",
-      "name": "template-c8d76c5174f2ab676155e5abf16964e707653b6fbaa2a8a52f19b50587699da4-41",
-      "path": "icons/data-loss-prevention/template-c8d76c5174f2ab676155e5abf16964e707653b6fbaa2a8a52f19b50587699da4-41.svg",
+      "name": "template-c8d76c5174f2ab676155e5abf16964e707653b6fbaa2a8a52f19b50587699da4-42",
+      "path": "icons/data-loss-prevention/template-c8d76c5174f2ab676155e5abf16964e707653b6fbaa2a8a52f19b50587699da4-42.svg",
       "sha256": "a1d73a8a33eda3a40f0fbc2793723c71e6d92a607c197a19cf90b681fbf1e6c2",
-      "templateIndex": 41
+      "templateIndex": 42
     },
     {
       "dataIconName": "azureSubscriptionIcon",
       "extension": "data_loss_prevention",
       "module": "DataLossPreventionMicroUi",
       "moduleId": "data-loss-prevention",
-      "name": "template-68d2683b64e80fd0bafb38d5d199846307209a50eee8a89b5a4cc256141392c8-42",
-      "path": "icons/data-loss-prevention/template-68d2683b64e80fd0bafb38d5d199846307209a50eee8a89b5a4cc256141392c8-42.svg",
+      "name": "template-68d2683b64e80fd0bafb38d5d199846307209a50eee8a89b5a4cc256141392c8-43",
+      "path": "icons/data-loss-prevention/template-68d2683b64e80fd0bafb38d5d199846307209a50eee8a89b5a4cc256141392c8-43.svg",
       "sha256": "71ea557e9da97634160f86fc7a054e97a65dc8486759c839d8551d500d553b61",
-      "templateIndex": 42
+      "templateIndex": 43
     },
     {
       "dataIconName": null,
@@ -34881,126 +34791,6 @@
       "path": "icons/dbmanageability/template-45eb2d0364bb9c4ad56946cf066ed8e540d75425476752c42380f8f0aa5d8f40-33.svg",
       "sha256": "58e74dd44b4e7dde83140914bfca6af4b79237468cb3ffaa73fd759dd903231a",
       "templateIndex": 33
-    },
-    {
-      "dataIconName": null,
-      "extension": "demand_forecasting",
-      "module": "DemandForecastingMicroUi",
-      "moduleId": "demand-forecasting",
-      "name": "template-6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d-0",
-      "path": "icons/demand-forecasting/template-6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d-0.svg",
-      "sha256": "b12e0d83ce2357d80b89c57694814d0a3abdaf8c40724f2049af8b7f01b7812b",
-      "templateIndex": 0
-    },
-    {
-      "dataIconName": null,
-      "extension": "demand_forecasting",
-      "module": "DemandForecastingMicroUi",
-      "moduleId": "demand-forecasting",
-      "name": "template-6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d-1",
-      "path": "icons/demand-forecasting/template-6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d-1.svg",
-      "sha256": "b12e0d83ce2357d80b89c57694814d0a3abdaf8c40724f2049af8b7f01b7812b",
-      "templateIndex": 1
-    },
-    {
-      "dataIconName": "severityAlternateIcon",
-      "extension": "demand_forecasting",
-      "module": "DemandForecastingMicroUi",
-      "moduleId": "demand-forecasting",
-      "name": "template-243b55f19e7b3689a7d0a9cc59417b3eeb929ae52f8cc43e6011a01832f1ecbf-2",
-      "path": "icons/demand-forecasting/template-243b55f19e7b3689a7d0a9cc59417b3eeb929ae52f8cc43e6011a01832f1ecbf-2.svg",
-      "sha256": "25d7547a997c159d755391d380d15d97624726bc98a7d7bd2c4e403cecc8bf3a",
-      "templateIndex": 2
-    },
-    {
-      "dataIconName": "statusErrorIcon",
-      "extension": "demand_forecasting",
-      "module": "DemandForecastingMicroUi",
-      "moduleId": "demand-forecasting",
-      "name": "template-ab3d1b5246b55bf99f88692c80a01a1e87cc8889765f558112d71d0c52a61c82-3",
-      "path": "icons/demand-forecasting/template-ab3d1b5246b55bf99f88692c80a01a1e87cc8889765f558112d71d0c52a61c82-3.svg",
-      "sha256": "6f497ddef409f8214d646615d5d94c8836479c4175adc0a726adecf1b61070c4",
-      "templateIndex": 3
-    },
-    {
-      "dataIconName": "statusInfoIcon",
-      "extension": "demand_forecasting",
-      "module": "DemandForecastingMicroUi",
-      "moduleId": "demand-forecasting",
-      "name": "template-df295bcd891890e448b31bd919918ef6fb1bb38bfb6fff5eab6d9e1045350086-4",
-      "path": "icons/demand-forecasting/template-df295bcd891890e448b31bd919918ef6fb1bb38bfb6fff5eab6d9e1045350086-4.svg",
-      "sha256": "a4b40a76d0b5e17213fa809e8b739717aa8ac4eeb07284d556f9f311c52c0a9c",
-      "templateIndex": 4
-    },
-    {
-      "dataIconName": "statusRecommendationBlueIcon",
-      "extension": "demand_forecasting",
-      "module": "DemandForecastingMicroUi",
-      "moduleId": "demand-forecasting",
-      "name": "template-9807fc204370497868be71703b2ee6d3f9f3a0de262638a9947eceb949bd2979-5",
-      "path": "icons/demand-forecasting/template-9807fc204370497868be71703b2ee6d3f9f3a0de262638a9947eceb949bd2979-5.svg",
-      "sha256": "ab0287988770534529107378a6eba24a15f059e22b4d68d7c528b6a09532b422",
-      "templateIndex": 5
-    },
-    {
-      "dataIconName": "statusSuccessIcon",
-      "extension": "demand_forecasting",
-      "module": "DemandForecastingMicroUi",
-      "moduleId": "demand-forecasting",
-      "name": "template-900aa47b52444ca0786a4e53266bd993e18e583cec33ef2d33c74b2224e47305-6",
-      "path": "icons/demand-forecasting/template-900aa47b52444ca0786a4e53266bd993e18e583cec33ef2d33c74b2224e47305-6.svg",
-      "sha256": "0f1ceae840880721fe11f725cfcc8941ee456ea5ce1dc2fc441640816b505e7d",
-      "templateIndex": 6
-    },
-    {
-      "dataIconName": "statusWarningIcon",
-      "extension": "demand_forecasting",
-      "module": "DemandForecastingMicroUi",
-      "moduleId": "demand-forecasting",
-      "name": "template-0743a7b03b39f8176ffcbfb6483b175a4cf5d93b9781c619879d3ed3241adc2e-7",
-      "path": "icons/demand-forecasting/template-0743a7b03b39f8176ffcbfb6483b175a4cf5d93b9781c619879d3ed3241adc2e-7.svg",
-      "sha256": "d744c3b0aed2016edacaa5c1b93cac04193bb5e48e45012e13095562b44ea161",
-      "templateIndex": 7
-    },
-    {
-      "dataIconName": "externalLinkIcon",
-      "extension": "demand_forecasting",
-      "module": "DemandForecastingMicroUi",
-      "moduleId": "demand-forecasting",
-      "name": "template-8abfb67c47ad8b6fce1e6d03f351a883131f0a47d21ccaccd0e5a0aa13243b38-8",
-      "path": "icons/demand-forecasting/template-8abfb67c47ad8b6fce1e6d03f351a883131f0a47d21ccaccd0e5a0aa13243b38-8.svg",
-      "sha256": "4270166ad0fa933d964178aeffee9db89b133ceffa4044cbb2053492263575a4",
-      "templateIndex": 8
-    },
-    {
-      "dataIconName": "closeIcon",
-      "extension": "demand_forecasting",
-      "module": "DemandForecastingMicroUi",
-      "moduleId": "demand-forecasting",
-      "name": "template-50f3e917e909502bcada30379aea1b916aca2ac466f39156af37705fdfb90911-9",
-      "path": "icons/demand-forecasting/template-50f3e917e909502bcada30379aea1b916aca2ac466f39156af37705fdfb90911-9.svg",
-      "sha256": "193143e888fa0aaf0f993ec2be316f8f02ee3b489c7068db0e3a97d2682b2d29",
-      "templateIndex": 9
-    },
-    {
-      "dataIconName": "unfoldIcon",
-      "extension": "demand_forecasting",
-      "module": "DemandForecastingMicroUi",
-      "moduleId": "demand-forecasting",
-      "name": "template-fb4c0ae30d72760ea430f41a389958fb0df7a4a308c4a54b3731a704031d841e-10",
-      "path": "icons/demand-forecasting/template-fb4c0ae30d72760ea430f41a389958fb0df7a4a308c4a54b3731a704031d841e-10.svg",
-      "sha256": "746ea8a8ed03372231765871868e2b4a939fdab81e3d19b6529b3049b00127d7",
-      "templateIndex": 10
-    },
-    {
-      "dataIconName": "unfoldedIcon",
-      "extension": "demand_forecasting",
-      "module": "DemandForecastingMicroUi",
-      "moduleId": "demand-forecasting",
-      "name": "template-094e7f6101e86e55f2801a93efc455e42eaf35294305c9cef09a7486c84070d0-11",
-      "path": "icons/demand-forecasting/template-094e7f6101e86e55f2801a93efc455e42eaf35294305c9cef09a7486c84070d0-11.svg",
-      "sha256": "da922a3173a586bf922a81e502cae1b78d4fe3e8ca6134da34ea7ba66071af94",
-      "templateIndex": 11
     },
     {
       "dataIconName": null,
@@ -38063,54 +37853,34 @@
       "templateIndex": 35
     },
     {
-      "dataIconName": "doneIcon",
-      "extension": "easyapis",
-      "module": "EasyapisMicroUi",
-      "moduleId": "easyapis",
-      "name": "template-7d4cd58ec6a386b0409beab69e2d2a59d1debd2e2481b90c92c12ae3f4aaebae-36",
-      "path": "icons/easyapis/template-7d4cd58ec6a386b0409beab69e2d2a59d1debd2e2481b90c92c12ae3f4aaebae-36.svg",
-      "sha256": "4853472f882d5e3c7adaea97a01daeadd1f306da2b52664b093baa6d90953eaf",
-      "templateIndex": 36
-    },
-    {
       "dataIconName": "extensionIcon",
       "extension": "easyapis",
       "module": "EasyapisMicroUi",
       "moduleId": "easyapis",
-      "name": "template-4bbbb2d591af2de462b1941d79ff39b34a71c2be4b105c4ae43b91a84004b9e3-37",
-      "path": "icons/easyapis/template-4bbbb2d591af2de462b1941d79ff39b34a71c2be4b105c4ae43b91a84004b9e3-37.svg",
+      "name": "template-4bbbb2d591af2de462b1941d79ff39b34a71c2be4b105c4ae43b91a84004b9e3-36",
+      "path": "icons/easyapis/template-4bbbb2d591af2de462b1941d79ff39b34a71c2be4b105c4ae43b91a84004b9e3-36.svg",
       "sha256": "f7007978c5dac650e9f85a03b5eff87806c14b8620a4e79ffae3ee9b423e4f0b",
-      "templateIndex": 37
+      "templateIndex": 36
     },
     {
       "dataIconName": "timerIcon",
       "extension": "easyapis",
       "module": "EasyapisMicroUi",
       "moduleId": "easyapis",
-      "name": "template-c6dd824c1ce660df9ab088cb86653ed488cb65e7284fa60982829e222fb80cd0-38",
-      "path": "icons/easyapis/template-c6dd824c1ce660df9ab088cb86653ed488cb65e7284fa60982829e222fb80cd0-38.svg",
+      "name": "template-c6dd824c1ce660df9ab088cb86653ed488cb65e7284fa60982829e222fb80cd0-37",
+      "path": "icons/easyapis/template-c6dd824c1ce660df9ab088cb86653ed488cb65e7284fa60982829e222fb80cd0-37.svg",
       "sha256": "c4e8f114ef53c3df2dbf1d491d823ea7a1c18e20d1ce1ac2b7905fd7d5f48e28",
-      "templateIndex": 38
+      "templateIndex": 37
     },
     {
       "dataIconName": "aiChatSectionIcon",
       "extension": "easyapis",
       "module": "EasyapisMicroUi",
       "moduleId": "easyapis",
-      "name": "template-26c37df704b8dcaedf0cac54f5bed416fe1a92adca507c6943e12f581704fe62-39",
-      "path": "icons/easyapis/template-26c37df704b8dcaedf0cac54f5bed416fe1a92adca507c6943e12f581704fe62-39.svg",
+      "name": "template-26c37df704b8dcaedf0cac54f5bed416fe1a92adca507c6943e12f581704fe62-38",
+      "path": "icons/easyapis/template-26c37df704b8dcaedf0cac54f5bed416fe1a92adca507c6943e12f581704fe62-38.svg",
       "sha256": "b531e0a2be5cd9fbd4f5df8d2c3f64ea9bbf290f4bc967153a49d94b2b8e7d3e",
-      "templateIndex": 39
-    },
-    {
-      "dataIconName": "welcomeSectionIcon",
-      "extension": "easyapis",
-      "module": "EasyapisMicroUi",
-      "moduleId": "easyapis",
-      "name": "template-3be161ecf1683e7e0dd21067c3bd390b0edf984bb3dcae71d670c68d5abf11ef-40",
-      "path": "icons/easyapis/template-3be161ecf1683e7e0dd21067c3bd390b0edf984bb3dcae71d670c68d5abf11ef-40.svg",
-      "sha256": "98bb656a50e1ae9e81d74f4f472b1cacc906bd8ced15e35b7b52116142602ed1",
-      "templateIndex": 40
+      "templateIndex": 38
     },
     {
       "dataIconName": null,
@@ -65033,214 +64803,224 @@
       "templateIndex": 1
     },
     {
-      "dataIconName": "aiErrorIcon",
-      "extension": "sdui_widget_viewer",
-      "module": "SduiWidgetViewerMicroUi",
-      "moduleId": "sdui-widget-viewer",
-      "name": "template-cc017b92478635d2867c685899975c4c396e70543b6fa5806f70bb90e3f4e1c6-2",
-      "path": "icons/sdui-widget-viewer/template-cc017b92478635d2867c685899975c4c396e70543b6fa5806f70bb90e3f4e1c6-2.svg",
-      "sha256": "e013dbd41ba7d30acdd3890952649c6a039f201ff46f4f4d3d617bbf49cb577a",
-      "templateIndex": 2
-    },
-    {
-      "dataIconName": "aiInfoIcon",
-      "extension": "sdui_widget_viewer",
-      "module": "SduiWidgetViewerMicroUi",
-      "moduleId": "sdui-widget-viewer",
-      "name": "template-2e5139966303fa99a49aaab45c41bb21ffb2ef6a1c0b99d4dae3d2764463bd12-3",
-      "path": "icons/sdui-widget-viewer/template-2e5139966303fa99a49aaab45c41bb21ffb2ef6a1c0b99d4dae3d2764463bd12-3.svg",
-      "sha256": "60e55eb214b69608ecc3e24f4f311ce734dcecceec474512cc7964721caaabde",
-      "templateIndex": 3
-    },
-    {
-      "dataIconName": "aiWarningIcon",
-      "extension": "sdui_widget_viewer",
-      "module": "SduiWidgetViewerMicroUi",
-      "moduleId": "sdui-widget-viewer",
-      "name": "template-80990b0b2efc9c39956cb8c72b0e6ed5fa2795542c46d01544414f2f87348714-4",
-      "path": "icons/sdui-widget-viewer/template-80990b0b2efc9c39956cb8c72b0e6ed5fa2795542c46d01544414f2f87348714-4.svg",
-      "sha256": "04ff76fc9ee470c51726628d961367db4753744f4b6345802b5f391a663eaa18",
-      "templateIndex": 4
-    },
-    {
-      "dataIconName": "severityAlternateIcon",
-      "extension": "sdui_widget_viewer",
-      "module": "SduiWidgetViewerMicroUi",
-      "moduleId": "sdui-widget-viewer",
-      "name": "template-243b55f19e7b3689a7d0a9cc59417b3eeb929ae52f8cc43e6011a01832f1ecbf-5",
-      "path": "icons/sdui-widget-viewer/template-243b55f19e7b3689a7d0a9cc59417b3eeb929ae52f8cc43e6011a01832f1ecbf-5.svg",
-      "sha256": "25d7547a997c159d755391d380d15d97624726bc98a7d7bd2c4e403cecc8bf3a",
-      "templateIndex": 5
-    },
-    {
-      "dataIconName": "statusErrorIcon",
-      "extension": "sdui_widget_viewer",
-      "module": "SduiWidgetViewerMicroUi",
-      "moduleId": "sdui-widget-viewer",
-      "name": "template-ab3d1b5246b55bf99f88692c80a01a1e87cc8889765f558112d71d0c52a61c82-6",
-      "path": "icons/sdui-widget-viewer/template-ab3d1b5246b55bf99f88692c80a01a1e87cc8889765f558112d71d0c52a61c82-6.svg",
-      "sha256": "6f497ddef409f8214d646615d5d94c8836479c4175adc0a726adecf1b61070c4",
-      "templateIndex": 6
-    },
-    {
-      "dataIconName": "statusInfoIcon",
-      "extension": "sdui_widget_viewer",
-      "module": "SduiWidgetViewerMicroUi",
-      "moduleId": "sdui-widget-viewer",
-      "name": "template-df295bcd891890e448b31bd919918ef6fb1bb38bfb6fff5eab6d9e1045350086-7",
-      "path": "icons/sdui-widget-viewer/template-df295bcd891890e448b31bd919918ef6fb1bb38bfb6fff5eab6d9e1045350086-7.svg",
-      "sha256": "a4b40a76d0b5e17213fa809e8b739717aa8ac4eeb07284d556f9f311c52c0a9c",
-      "templateIndex": 7
-    },
-    {
-      "dataIconName": "statusRecommendationBlueIcon",
-      "extension": "sdui_widget_viewer",
-      "module": "SduiWidgetViewerMicroUi",
-      "moduleId": "sdui-widget-viewer",
-      "name": "template-9807fc204370497868be71703b2ee6d3f9f3a0de262638a9947eceb949bd2979-8",
-      "path": "icons/sdui-widget-viewer/template-9807fc204370497868be71703b2ee6d3f9f3a0de262638a9947eceb949bd2979-8.svg",
-      "sha256": "ab0287988770534529107378a6eba24a15f059e22b4d68d7c528b6a09532b422",
-      "templateIndex": 8
-    },
-    {
-      "dataIconName": "statusSuccessIcon",
-      "extension": "sdui_widget_viewer",
-      "module": "SduiWidgetViewerMicroUi",
-      "moduleId": "sdui-widget-viewer",
-      "name": "template-900aa47b52444ca0786a4e53266bd993e18e583cec33ef2d33c74b2224e47305-9",
-      "path": "icons/sdui-widget-viewer/template-900aa47b52444ca0786a4e53266bd993e18e583cec33ef2d33c74b2224e47305-9.svg",
-      "sha256": "0f1ceae840880721fe11f725cfcc8941ee456ea5ce1dc2fc441640816b505e7d",
-      "templateIndex": 9
-    },
-    {
-      "dataIconName": "statusWarningIcon",
-      "extension": "sdui_widget_viewer",
-      "module": "SduiWidgetViewerMicroUi",
-      "moduleId": "sdui-widget-viewer",
-      "name": "template-0743a7b03b39f8176ffcbfb6483b175a4cf5d93b9781c619879d3ed3241adc2e-10",
-      "path": "icons/sdui-widget-viewer/template-0743a7b03b39f8176ffcbfb6483b175a4cf5d93b9781c619879d3ed3241adc2e-10.svg",
-      "sha256": "d744c3b0aed2016edacaa5c1b93cac04193bb5e48e45012e13095562b44ea161",
-      "templateIndex": 10
-    },
-    {
       "dataIconName": "aiOpenInNewIcon",
       "extension": "sdui_widget_viewer",
       "module": "SduiWidgetViewerMicroUi",
       "moduleId": "sdui-widget-viewer",
-      "name": "template-5f07575eba8469e97772a11528a1ffc088c2eeaf1768d1fb47c1f9d2e406cdeb-11",
-      "path": "icons/sdui-widget-viewer/template-5f07575eba8469e97772a11528a1ffc088c2eeaf1768d1fb47c1f9d2e406cdeb-11.svg",
+      "name": "template-5f07575eba8469e97772a11528a1ffc088c2eeaf1768d1fb47c1f9d2e406cdeb-2",
+      "path": "icons/sdui-widget-viewer/template-5f07575eba8469e97772a11528a1ffc088c2eeaf1768d1fb47c1f9d2e406cdeb-2.svg",
       "sha256": "ff335905090a3572e7cf1aac9ab15efb6fdc08478304272be1b7df6ed4ee54f9",
-      "templateIndex": 11
+      "templateIndex": 2
     },
     {
       "dataIconName": "externalLinkIcon",
       "extension": "sdui_widget_viewer",
       "module": "SduiWidgetViewerMicroUi",
       "moduleId": "sdui-widget-viewer",
-      "name": "template-8abfb67c47ad8b6fce1e6d03f351a883131f0a47d21ccaccd0e5a0aa13243b38-12",
-      "path": "icons/sdui-widget-viewer/template-8abfb67c47ad8b6fce1e6d03f351a883131f0a47d21ccaccd0e5a0aa13243b38-12.svg",
+      "name": "template-8abfb67c47ad8b6fce1e6d03f351a883131f0a47d21ccaccd0e5a0aa13243b38-3",
+      "path": "icons/sdui-widget-viewer/template-8abfb67c47ad8b6fce1e6d03f351a883131f0a47d21ccaccd0e5a0aa13243b38-3.svg",
       "sha256": "4270166ad0fa933d964178aeffee9db89b133ceffa4044cbb2053492263575a4",
-      "templateIndex": 12
+      "templateIndex": 3
     },
     {
       "dataIconName": "aiCloseIcon",
       "extension": "sdui_widget_viewer",
       "module": "SduiWidgetViewerMicroUi",
       "moduleId": "sdui-widget-viewer",
-      "name": "template-8842eae920f4b05f383742c8b63e549ba8e3ec54bab08d54e9290ba70104a215-13",
-      "path": "icons/sdui-widget-viewer/template-8842eae920f4b05f383742c8b63e549ba8e3ec54bab08d54e9290ba70104a215-13.svg",
+      "name": "template-8842eae920f4b05f383742c8b63e549ba8e3ec54bab08d54e9290ba70104a215-4",
+      "path": "icons/sdui-widget-viewer/template-8842eae920f4b05f383742c8b63e549ba8e3ec54bab08d54e9290ba70104a215-4.svg",
       "sha256": "fc29f227d89288cea89fddd210b84b4514a36ce377a43021ab6facf2e1dd7d24",
-      "templateIndex": 13
+      "templateIndex": 4
     },
     {
       "dataIconName": "closeIcon",
       "extension": "sdui_widget_viewer",
       "module": "SduiWidgetViewerMicroUi",
       "moduleId": "sdui-widget-viewer",
-      "name": "template-50f3e917e909502bcada30379aea1b916aca2ac466f39156af37705fdfb90911-14",
-      "path": "icons/sdui-widget-viewer/template-50f3e917e909502bcada30379aea1b916aca2ac466f39156af37705fdfb90911-14.svg",
+      "name": "template-50f3e917e909502bcada30379aea1b916aca2ac466f39156af37705fdfb90911-5",
+      "path": "icons/sdui-widget-viewer/template-50f3e917e909502bcada30379aea1b916aca2ac466f39156af37705fdfb90911-5.svg",
       "sha256": "193143e888fa0aaf0f993ec2be316f8f02ee3b489c7068db0e3a97d2682b2d29",
-      "templateIndex": 14
+      "templateIndex": 5
     },
     {
       "dataIconName": "aiExpandLessIcon",
       "extension": "sdui_widget_viewer",
       "module": "SduiWidgetViewerMicroUi",
       "moduleId": "sdui-widget-viewer",
-      "name": "template-31c7df4f890f98461f93dec9d20a606b253dd45e548797be829a1a93b3627b19-15",
-      "path": "icons/sdui-widget-viewer/template-31c7df4f890f98461f93dec9d20a606b253dd45e548797be829a1a93b3627b19-15.svg",
+      "name": "template-31c7df4f890f98461f93dec9d20a606b253dd45e548797be829a1a93b3627b19-6",
+      "path": "icons/sdui-widget-viewer/template-31c7df4f890f98461f93dec9d20a606b253dd45e548797be829a1a93b3627b19-6.svg",
       "sha256": "46124ead9d460f719b4a8ba4e6e7712437fded188c26a62d5ccd031cb0473f21",
-      "templateIndex": 15
+      "templateIndex": 6
     },
     {
       "dataIconName": "aiExpandMoreIcon",
       "extension": "sdui_widget_viewer",
       "module": "SduiWidgetViewerMicroUi",
       "moduleId": "sdui-widget-viewer",
-      "name": "template-a6da8bab75f2c3d0e4ff17addee7de60c077604caacc38b003ab85c633427413-16",
-      "path": "icons/sdui-widget-viewer/template-a6da8bab75f2c3d0e4ff17addee7de60c077604caacc38b003ab85c633427413-16.svg",
+      "name": "template-a6da8bab75f2c3d0e4ff17addee7de60c077604caacc38b003ab85c633427413-7",
+      "path": "icons/sdui-widget-viewer/template-a6da8bab75f2c3d0e4ff17addee7de60c077604caacc38b003ab85c633427413-7.svg",
       "sha256": "8de699ec30f45fae49f7088acd6c65ed416345522816b2d3f796085a453406ae",
-      "templateIndex": 16
+      "templateIndex": 7
     },
     {
       "dataIconName": "unfoldIcon",
       "extension": "sdui_widget_viewer",
       "module": "SduiWidgetViewerMicroUi",
       "moduleId": "sdui-widget-viewer",
-      "name": "template-fb4c0ae30d72760ea430f41a389958fb0df7a4a308c4a54b3731a704031d841e-17",
-      "path": "icons/sdui-widget-viewer/template-fb4c0ae30d72760ea430f41a389958fb0df7a4a308c4a54b3731a704031d841e-17.svg",
+      "name": "template-fb4c0ae30d72760ea430f41a389958fb0df7a4a308c4a54b3731a704031d841e-8",
+      "path": "icons/sdui-widget-viewer/template-fb4c0ae30d72760ea430f41a389958fb0df7a4a308c4a54b3731a704031d841e-8.svg",
       "sha256": "746ea8a8ed03372231765871868e2b4a939fdab81e3d19b6529b3049b00127d7",
-      "templateIndex": 17
+      "templateIndex": 8
     },
     {
       "dataIconName": "unfoldedIcon",
       "extension": "sdui_widget_viewer",
       "module": "SduiWidgetViewerMicroUi",
       "moduleId": "sdui-widget-viewer",
-      "name": "template-094e7f6101e86e55f2801a93efc455e42eaf35294305c9cef09a7486c84070d0-18",
-      "path": "icons/sdui-widget-viewer/template-094e7f6101e86e55f2801a93efc455e42eaf35294305c9cef09a7486c84070d0-18.svg",
+      "name": "template-094e7f6101e86e55f2801a93efc455e42eaf35294305c9cef09a7486c84070d0-9",
+      "path": "icons/sdui-widget-viewer/template-094e7f6101e86e55f2801a93efc455e42eaf35294305c9cef09a7486c84070d0-9.svg",
       "sha256": "da922a3173a586bf922a81e502cae1b78d4fe3e8ca6134da34ea7ba66071af94",
-      "templateIndex": 18
+      "templateIndex": 9
     },
     {
       "dataIconName": "copyIcon",
       "extension": "sdui_widget_viewer",
       "module": "SduiWidgetViewerMicroUi",
       "moduleId": "sdui-widget-viewer",
-      "name": "template-4d0b11e2be59c2525b2f6745cb912e0a36e7b7dbec6292d1e7e2c828ed2e0972-19",
-      "path": "icons/sdui-widget-viewer/template-4d0b11e2be59c2525b2f6745cb912e0a36e7b7dbec6292d1e7e2c828ed2e0972-19.svg",
+      "name": "template-4d0b11e2be59c2525b2f6745cb912e0a36e7b7dbec6292d1e7e2c828ed2e0972-10",
+      "path": "icons/sdui-widget-viewer/template-4d0b11e2be59c2525b2f6745cb912e0a36e7b7dbec6292d1e7e2c828ed2e0972-10.svg",
       "sha256": "765ba7f10084ac197674544a4d688b84e96b05fc1c7a2b86e7133c100c2cd11c",
-      "templateIndex": 19
+      "templateIndex": 10
     },
     {
       "dataIconName": "downIcon",
       "extension": "sdui_widget_viewer",
       "module": "SduiWidgetViewerMicroUi",
       "moduleId": "sdui-widget-viewer",
-      "name": "template-304b3124cf7b0216622f9f043dab271c779203aff2762dfc9870cb7b81debe21-20",
-      "path": "icons/sdui-widget-viewer/template-304b3124cf7b0216622f9f043dab271c779203aff2762dfc9870cb7b81debe21-20.svg",
+      "name": "template-304b3124cf7b0216622f9f043dab271c779203aff2762dfc9870cb7b81debe21-11",
+      "path": "icons/sdui-widget-viewer/template-304b3124cf7b0216622f9f043dab271c779203aff2762dfc9870cb7b81debe21-11.svg",
       "sha256": "775bbe3a08b199bca08f3de158d81e31879a2e355c22d7beac2b8682406f8cd7",
-      "templateIndex": 20
+      "templateIndex": 11
     },
     {
       "dataIconName": "upIcon",
       "extension": "sdui_widget_viewer",
       "module": "SduiWidgetViewerMicroUi",
       "moduleId": "sdui-widget-viewer",
-      "name": "template-428988c4ed8e1fa2c4717efefeda8c09a7e2c6c90611d0e59f121208fadf6153-21",
-      "path": "icons/sdui-widget-viewer/template-428988c4ed8e1fa2c4717efefeda8c09a7e2c6c90611d0e59f121208fadf6153-21.svg",
+      "name": "template-428988c4ed8e1fa2c4717efefeda8c09a7e2c6c90611d0e59f121208fadf6153-12",
+      "path": "icons/sdui-widget-viewer/template-428988c4ed8e1fa2c4717efefeda8c09a7e2c6c90611d0e59f121208fadf6153-12.svg",
       "sha256": "e984879f66abd5ff09e4b7471991dd47555f69a87ae09f1e8d2f8dd07885e151",
-      "templateIndex": 21
+      "templateIndex": 12
     },
     {
       "dataIconName": "chatSparkIcon",
       "extension": "sdui_widget_viewer",
       "module": "SduiWidgetViewerMicroUi",
       "moduleId": "sdui-widget-viewer",
-      "name": "template-97b7910bbd119b5f9ce6f578544ba500f73f59ba01a9607382238c89dcb4e0eb-22",
-      "path": "icons/sdui-widget-viewer/template-97b7910bbd119b5f9ce6f578544ba500f73f59ba01a9607382238c89dcb4e0eb-22.svg",
+      "name": "template-97b7910bbd119b5f9ce6f578544ba500f73f59ba01a9607382238c89dcb4e0eb-13",
+      "path": "icons/sdui-widget-viewer/template-97b7910bbd119b5f9ce6f578544ba500f73f59ba01a9607382238c89dcb4e0eb-13.svg",
       "sha256": "164becba617ec84532d3f7ffbffc1428175027ba101fd72a298404a48195f23f",
+      "templateIndex": 13
+    },
+    {
+      "dataIconName": "aiErrorIcon",
+      "extension": "sdui_widget_viewer",
+      "module": "SduiWidgetViewerMicroUi",
+      "moduleId": "sdui-widget-viewer",
+      "name": "template-cc017b92478635d2867c685899975c4c396e70543b6fa5806f70bb90e3f4e1c6-14",
+      "path": "icons/sdui-widget-viewer/template-cc017b92478635d2867c685899975c4c396e70543b6fa5806f70bb90e3f4e1c6-14.svg",
+      "sha256": "e013dbd41ba7d30acdd3890952649c6a039f201ff46f4f4d3d617bbf49cb577a",
+      "templateIndex": 14
+    },
+    {
+      "dataIconName": "aiInfoIcon",
+      "extension": "sdui_widget_viewer",
+      "module": "SduiWidgetViewerMicroUi",
+      "moduleId": "sdui-widget-viewer",
+      "name": "template-2e5139966303fa99a49aaab45c41bb21ffb2ef6a1c0b99d4dae3d2764463bd12-15",
+      "path": "icons/sdui-widget-viewer/template-2e5139966303fa99a49aaab45c41bb21ffb2ef6a1c0b99d4dae3d2764463bd12-15.svg",
+      "sha256": "60e55eb214b69608ecc3e24f4f311ce734dcecceec474512cc7964721caaabde",
+      "templateIndex": 15
+    },
+    {
+      "dataIconName": "aiWarningIcon",
+      "extension": "sdui_widget_viewer",
+      "module": "SduiWidgetViewerMicroUi",
+      "moduleId": "sdui-widget-viewer",
+      "name": "template-80990b0b2efc9c39956cb8c72b0e6ed5fa2795542c46d01544414f2f87348714-16",
+      "path": "icons/sdui-widget-viewer/template-80990b0b2efc9c39956cb8c72b0e6ed5fa2795542c46d01544414f2f87348714-16.svg",
+      "sha256": "04ff76fc9ee470c51726628d961367db4753744f4b6345802b5f391a663eaa18",
+      "templateIndex": 16
+    },
+    {
+      "dataIconName": "severityAlternateIcon",
+      "extension": "sdui_widget_viewer",
+      "module": "SduiWidgetViewerMicroUi",
+      "moduleId": "sdui-widget-viewer",
+      "name": "template-243b55f19e7b3689a7d0a9cc59417b3eeb929ae52f8cc43e6011a01832f1ecbf-17",
+      "path": "icons/sdui-widget-viewer/template-243b55f19e7b3689a7d0a9cc59417b3eeb929ae52f8cc43e6011a01832f1ecbf-17.svg",
+      "sha256": "25d7547a997c159d755391d380d15d97624726bc98a7d7bd2c4e403cecc8bf3a",
+      "templateIndex": 17
+    },
+    {
+      "dataIconName": "statusErrorIcon",
+      "extension": "sdui_widget_viewer",
+      "module": "SduiWidgetViewerMicroUi",
+      "moduleId": "sdui-widget-viewer",
+      "name": "template-ab3d1b5246b55bf99f88692c80a01a1e87cc8889765f558112d71d0c52a61c82-18",
+      "path": "icons/sdui-widget-viewer/template-ab3d1b5246b55bf99f88692c80a01a1e87cc8889765f558112d71d0c52a61c82-18.svg",
+      "sha256": "6f497ddef409f8214d646615d5d94c8836479c4175adc0a726adecf1b61070c4",
+      "templateIndex": 18
+    },
+    {
+      "dataIconName": "statusInfoIcon",
+      "extension": "sdui_widget_viewer",
+      "module": "SduiWidgetViewerMicroUi",
+      "moduleId": "sdui-widget-viewer",
+      "name": "template-df295bcd891890e448b31bd919918ef6fb1bb38bfb6fff5eab6d9e1045350086-19",
+      "path": "icons/sdui-widget-viewer/template-df295bcd891890e448b31bd919918ef6fb1bb38bfb6fff5eab6d9e1045350086-19.svg",
+      "sha256": "a4b40a76d0b5e17213fa809e8b739717aa8ac4eeb07284d556f9f311c52c0a9c",
+      "templateIndex": 19
+    },
+    {
+      "dataIconName": "statusRecommendationBlueIcon",
+      "extension": "sdui_widget_viewer",
+      "module": "SduiWidgetViewerMicroUi",
+      "moduleId": "sdui-widget-viewer",
+      "name": "template-9807fc204370497868be71703b2ee6d3f9f3a0de262638a9947eceb949bd2979-20",
+      "path": "icons/sdui-widget-viewer/template-9807fc204370497868be71703b2ee6d3f9f3a0de262638a9947eceb949bd2979-20.svg",
+      "sha256": "ab0287988770534529107378a6eba24a15f059e22b4d68d7c528b6a09532b422",
+      "templateIndex": 20
+    },
+    {
+      "dataIconName": "statusSuccessIcon",
+      "extension": "sdui_widget_viewer",
+      "module": "SduiWidgetViewerMicroUi",
+      "moduleId": "sdui-widget-viewer",
+      "name": "template-900aa47b52444ca0786a4e53266bd993e18e583cec33ef2d33c74b2224e47305-21",
+      "path": "icons/sdui-widget-viewer/template-900aa47b52444ca0786a4e53266bd993e18e583cec33ef2d33c74b2224e47305-21.svg",
+      "sha256": "0f1ceae840880721fe11f725cfcc8941ee456ea5ce1dc2fc441640816b505e7d",
+      "templateIndex": 21
+    },
+    {
+      "dataIconName": "statusWarningIcon",
+      "extension": "sdui_widget_viewer",
+      "module": "SduiWidgetViewerMicroUi",
+      "moduleId": "sdui-widget-viewer",
+      "name": "template-0743a7b03b39f8176ffcbfb6483b175a4cf5d93b9781c619879d3ed3241adc2e-22",
+      "path": "icons/sdui-widget-viewer/template-0743a7b03b39f8176ffcbfb6483b175a4cf5d93b9781c619879d3ed3241adc2e-22.svg",
+      "sha256": "d744c3b0aed2016edacaa5c1b93cac04193bb5e48e45012e13095562b44ea161",
       "templateIndex": 22
+    },
+    {
+      "dataIconName": "closeIcon",
+      "extension": "sdui_widget_viewer",
+      "module": "SduiWidgetViewerMicroUi",
+      "moduleId": "sdui-widget-viewer",
+      "name": "template-50f3e917e909502bcada30379aea1b916aca2ac466f39156af37705fdfb90911-24",
+      "path": "icons/sdui-widget-viewer/template-50f3e917e909502bcada30379aea1b916aca2ac466f39156af37705fdfb90911-24.svg",
+      "sha256": "5f2824a8b4cb290926e504d0b3d8de184a251e21cd92d2d2e49c75cfa37d43e8",
+      "templateIndex": 24
     },
     {
       "dataIconName": null,
@@ -76410,6 +76190,6 @@
   "source": "Google Cloud Console",
   "sourceLock": {
     "path": "source-lock.json",
-    "sha256": "abb561476eb22b2532f98b697373769e2df02b7a011e6952ec7598bbcc24a198"
+    "sha256": "997d5e2a1885b70b615914424cf15b0e8c83fe323a18fb370634451023b95e9e"
   }
 }
