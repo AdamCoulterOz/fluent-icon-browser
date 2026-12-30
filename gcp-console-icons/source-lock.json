@@ -1,5 +1,5 @@
 {
-  "contentSha256": "770191723799a96cdf6adfd88d661669805c8b83855ee977c9d8bbfd6971fdc3",
+  "contentSha256": "321a2ec23e0ef74a4159dae73c98354bb997b2b2279edae753ec0a135e56504a",
   "format": "gcp-console-svg-archive-v1",
   "modules": [
     {
@@ -209,8 +209,8 @@
       "extension": "audit_manager",
       "id": "audit-manager",
       "module": "AuditManagerMicroUi",
-      "sha256": "bce43153c5848849893b6d74e5a9b30095892fe8b7f2983bcf49ac34bb3e572e",
-      "url": "https://www.gstatic.com/_/mss/boq-cloud-client/_/js/k=boq-cloud-client.AuditManagerMicroUi.en_US.eFYYGRxKdl0.es6.O/am=AQAAAAAAAAAI/d=1/rs=AJ563L81i0-p4tNPFrVf5vJwfnV6LhjOqQ/m=b"
+      "sha256": "52e51849031841fc4e613d3d083a594f0290f1cef628a83c2baf55bd48f8742b",
+      "url": "https://www.gstatic.com/_/mss/boq-cloud-client/_/js/k=boq-cloud-client.AuditManagerMicroUi.en_US.0zB9_MV5Um0.es6.O/am=AQAAAAAAAAAE/d=1/rs=AJ563L-eoMneiWGHbV3rE-IEX5pmHMWfSQ/m=b"
     },
     {
       "extension": "autocloud",
@@ -811,8 +811,8 @@
       "extension": "dspm",
       "id": "dspm",
       "module": "DspmMicroUi",
-      "sha256": "e1d6f8ef53b43de50684d0979e90ae890be2d48a5081da8335b94baa3e7ea4bc",
-      "url": "https://www.gstatic.com/_/mss/boq-cloud-client/_/js/k=boq-cloud-client.DspmMicroUi.en_US.KmBjIjWEkEE.es6.O/am=AQAAAAAAAIA/d=1/rs=AJ563L979vZA8VVLFSklUibnMFA69rFQnA/m=b"
+      "sha256": "020705a57da34b0820a3166205dac3a87b58da3506281ffe5de8ab0ffbca60ac",
+      "url": "https://www.gstatic.com/_/mss/boq-cloud-client/_/js/k=boq-cloud-client.DspmMicroUi.en_US.0z_p1bTm6co.es6.O/am=AQAAAAAAAAAC/d=1/rs=AJ563L89-1EJGC1zEFm-OBGmtVWDNrkktg/m=b"
     },
     {
       "extension": "duet_ai_admin",
@@ -825,8 +825,8 @@
       "extension": "earth",
       "id": "earth",
       "module": "EarthMicroUi",
-      "sha256": "e72d4bf87584f4e3fc9a1d9fdcaac4ce25d7e55e8548436a87bfded7a75dbec8",
-      "url": "https://www.gstatic.com/_/mss/boq-cloud-client/_/js/k=boq-cloud-client.EarthMicroUi.en_US.iaUQUKmMd7g.es6.O/am=AQ/d=1/rs=AJ563L85Py07_y-Ttl1QGcpScAApzOfoIA/m=b"
+      "sha256": "4afbdb64fe5ab14411764c8d325652333640a84105a0575f2d7787fb8ed576b2",
+      "url": "https://www.gstatic.com/_/mss/boq-cloud-client/_/js/k=boq-cloud-client.EarthMicroUi.en_US.4map0KMJtmM.es6.O/am=AQAAAAAA4A/d=1/rs=AJ563L8HgKyrINJYd18qR3UJaBXSaHqFaw/m=b"
     },
     {
       "extension": "earth_engine",
@@ -923,8 +923,8 @@
       "extension": "getting_started",
       "id": "getting-started",
       "module": "GettingStartedMicroUi",
-      "sha256": "8703fd41c687f1f8d05c4671e6cbabf3bbb2406a9f0711f06eea601c70d19485",
-      "url": "https://www.gstatic.com/_/mss/boq-cloud-client/_/js/k=boq-cloud-client.GettingStartedMicroUi.en_US.aupLdZJSmbo.es6.O/am=AQAAAAAAAAAACA/d=1/rs=AJ563L812nVgG3g4AUJLio1iNWczwKxSEQ/m=b"
+      "sha256": "65f4035043819d6879011c6679a65c0a26562df0909c3d4cb7007b5392a9e3eb",
+      "url": "https://www.gstatic.com/_/mss/boq-cloud-client/_/js/k=boq-cloud-client.GettingStartedMicroUi.en_US.wVX5x6tHwVw.es6.O/am=AQAAAAAAAAAAEA/d=1/rs=AJ563L83oxT1SXHy_OsV_EL1YR4AM_S59A/m=b"
     },
     {
       "extension": "gke_backup",
@@ -1056,8 +1056,8 @@
       "extension": "knowledge_agent",
       "id": "knowledge-agent",
       "module": "KnowledgeAgentMicroUi",
-      "sha256": "a87b4147beeea0735e746178538efaa3253b1cd067812ce364cec28262c2cbea",
-      "url": "https://www.gstatic.com/_/mss/boq-cloud-client/_/js/k=boq-cloud-client.KnowledgeAgentMicroUi.en_US.2c7_Q2NjC-0.es6.O/am=AQAAAAAARg/d=1/rs=AJ563L90pt4cEmsRJAdBGsLWNG1w4jyl0Q/m=b"
+      "sha256": "c3474d713ffdfa0e319ff4c9a63079c266eb77cee71ca360a2624b2add8a2434",
+      "url": "https://www.gstatic.com/_/mss/boq-cloud-client/_/js/k=boq-cloud-client.KnowledgeAgentMicroUi.en_US.nUvvqVf3pyQ.es6.O/am=AQAAAAAARg/d=1/rs=AJ563L-LzQXgmDB3iDHbF_b55--1rWQX-A/m=b"
     },
     {
       "extension": "knowledge_graph",
@@ -1252,8 +1252,8 @@
       "extension": "metropolis",
       "id": "metropolis",
       "module": "MetropolisMicroUi",
-      "sha256": "782131e4a987aa9fb80dd3dcf1ffdc7aca57adbe0f52ee02b9234419e034dea0",
-      "url": "https://www.gstatic.com/_/mss/boq-cloud-client/_/js/k=boq-cloud-client.MetropolisMicroUi.en_US.AVlgb31gX9A.es6.O/am=AQAAAAAAAAAABA/d=1/rs=AJ563L-ribIC_rhWFPVLShP1O2unlUB8ig/m=b"
+      "sha256": "bffcd99912fdd4fa33d7eb71a5e8ff625c08ab2111c297ea140ab9fb7a4ba3ee",
+      "url": "https://www.gstatic.com/_/mss/boq-cloud-client/_/js/k=boq-cloud-client.MetropolisMicroUi.en_US.7LDHXclkb08.es6.O/am=AQAAAAAAAAAABA/d=1/rs=AJ563L9607-gMKC_AKIQzACko1af7f3HoA/m=b"
     },
     {
       "extension": "microkitchen",

@@ -1,6 +1,6 @@
 {
   "format": "gcp-console-svg-archive-v1",
-  "iconCount": 7618,
+  "iconCount": 7620,
   "icons": [
     {
       "dataIconName": null,
@@ -36703,6 +36703,16 @@
       "templateIndex": 26
     },
     {
+      "dataIconName": "searchIcon",
+      "extension": "dspm",
+      "module": "DspmMicroUi",
+      "moduleId": "dspm",
+      "name": "template-aaa333281d963c59ceb4ba68ca6d04e8b9f46488054685a2d735cff08769f50e-27",
+      "path": "icons/dspm/template-aaa333281d963c59ceb4ba68ca6d04e8b9f46488054685a2d735cff08769f50e-27.svg",
+      "sha256": "b22a02e0f7b22bbb8eb2e0b9588f91f22113d76feaac425afeb9fcbac39f997b",
+      "templateIndex": 27
+    },
+    {
       "dataIconName": null,
       "extension": "duet_ai_admin",
       "module": "DuetAiAdminMicroUi",
@@ -37053,214 +37063,224 @@
       "templateIndex": 1
     },
     {
-      "dataIconName": "aiErrorIcon",
-      "extension": "earth",
-      "module": "EarthMicroUi",
-      "moduleId": "earth",
-      "name": "template-cc017b92478635d2867c685899975c4c396e70543b6fa5806f70bb90e3f4e1c6-2",
-      "path": "icons/earth/template-cc017b92478635d2867c685899975c4c396e70543b6fa5806f70bb90e3f4e1c6-2.svg",
-      "sha256": "e013dbd41ba7d30acdd3890952649c6a039f201ff46f4f4d3d617bbf49cb577a",
-      "templateIndex": 2
-    },
-    {
-      "dataIconName": "aiInfoIcon",
-      "extension": "earth",
-      "module": "EarthMicroUi",
-      "moduleId": "earth",
-      "name": "template-2e5139966303fa99a49aaab45c41bb21ffb2ef6a1c0b99d4dae3d2764463bd12-3",
-      "path": "icons/earth/template-2e5139966303fa99a49aaab45c41bb21ffb2ef6a1c0b99d4dae3d2764463bd12-3.svg",
-      "sha256": "60e55eb214b69608ecc3e24f4f311ce734dcecceec474512cc7964721caaabde",
-      "templateIndex": 3
-    },
-    {
-      "dataIconName": "aiWarningIcon",
-      "extension": "earth",
-      "module": "EarthMicroUi",
-      "moduleId": "earth",
-      "name": "template-80990b0b2efc9c39956cb8c72b0e6ed5fa2795542c46d01544414f2f87348714-4",
-      "path": "icons/earth/template-80990b0b2efc9c39956cb8c72b0e6ed5fa2795542c46d01544414f2f87348714-4.svg",
-      "sha256": "04ff76fc9ee470c51726628d961367db4753744f4b6345802b5f391a663eaa18",
-      "templateIndex": 4
-    },
-    {
-      "dataIconName": "severityAlternateIcon",
-      "extension": "earth",
-      "module": "EarthMicroUi",
-      "moduleId": "earth",
-      "name": "template-243b55f19e7b3689a7d0a9cc59417b3eeb929ae52f8cc43e6011a01832f1ecbf-5",
-      "path": "icons/earth/template-243b55f19e7b3689a7d0a9cc59417b3eeb929ae52f8cc43e6011a01832f1ecbf-5.svg",
-      "sha256": "25d7547a997c159d755391d380d15d97624726bc98a7d7bd2c4e403cecc8bf3a",
-      "templateIndex": 5
-    },
-    {
-      "dataIconName": "statusErrorIcon",
-      "extension": "earth",
-      "module": "EarthMicroUi",
-      "moduleId": "earth",
-      "name": "template-ab3d1b5246b55bf99f88692c80a01a1e87cc8889765f558112d71d0c52a61c82-6",
-      "path": "icons/earth/template-ab3d1b5246b55bf99f88692c80a01a1e87cc8889765f558112d71d0c52a61c82-6.svg",
-      "sha256": "6f497ddef409f8214d646615d5d94c8836479c4175adc0a726adecf1b61070c4",
-      "templateIndex": 6
-    },
-    {
-      "dataIconName": "statusInfoIcon",
-      "extension": "earth",
-      "module": "EarthMicroUi",
-      "moduleId": "earth",
-      "name": "template-df295bcd891890e448b31bd919918ef6fb1bb38bfb6fff5eab6d9e1045350086-7",
-      "path": "icons/earth/template-df295bcd891890e448b31bd919918ef6fb1bb38bfb6fff5eab6d9e1045350086-7.svg",
-      "sha256": "a4b40a76d0b5e17213fa809e8b739717aa8ac4eeb07284d556f9f311c52c0a9c",
-      "templateIndex": 7
-    },
-    {
-      "dataIconName": "statusRecommendationBlueIcon",
-      "extension": "earth",
-      "module": "EarthMicroUi",
-      "moduleId": "earth",
-      "name": "template-9807fc204370497868be71703b2ee6d3f9f3a0de262638a9947eceb949bd2979-8",
-      "path": "icons/earth/template-9807fc204370497868be71703b2ee6d3f9f3a0de262638a9947eceb949bd2979-8.svg",
-      "sha256": "ab0287988770534529107378a6eba24a15f059e22b4d68d7c528b6a09532b422",
-      "templateIndex": 8
-    },
-    {
-      "dataIconName": "statusSuccessIcon",
-      "extension": "earth",
-      "module": "EarthMicroUi",
-      "moduleId": "earth",
-      "name": "template-900aa47b52444ca0786a4e53266bd993e18e583cec33ef2d33c74b2224e47305-9",
-      "path": "icons/earth/template-900aa47b52444ca0786a4e53266bd993e18e583cec33ef2d33c74b2224e47305-9.svg",
-      "sha256": "0f1ceae840880721fe11f725cfcc8941ee456ea5ce1dc2fc441640816b505e7d",
-      "templateIndex": 9
-    },
-    {
-      "dataIconName": "statusWarningIcon",
-      "extension": "earth",
-      "module": "EarthMicroUi",
-      "moduleId": "earth",
-      "name": "template-0743a7b03b39f8176ffcbfb6483b175a4cf5d93b9781c619879d3ed3241adc2e-10",
-      "path": "icons/earth/template-0743a7b03b39f8176ffcbfb6483b175a4cf5d93b9781c619879d3ed3241adc2e-10.svg",
-      "sha256": "d744c3b0aed2016edacaa5c1b93cac04193bb5e48e45012e13095562b44ea161",
-      "templateIndex": 10
-    },
-    {
       "dataIconName": "aiOpenInNewIcon",
       "extension": "earth",
       "module": "EarthMicroUi",
       "moduleId": "earth",
-      "name": "template-5f07575eba8469e97772a11528a1ffc088c2eeaf1768d1fb47c1f9d2e406cdeb-11",
-      "path": "icons/earth/template-5f07575eba8469e97772a11528a1ffc088c2eeaf1768d1fb47c1f9d2e406cdeb-11.svg",
+      "name": "template-5f07575eba8469e97772a11528a1ffc088c2eeaf1768d1fb47c1f9d2e406cdeb-2",
+      "path": "icons/earth/template-5f07575eba8469e97772a11528a1ffc088c2eeaf1768d1fb47c1f9d2e406cdeb-2.svg",
       "sha256": "ff335905090a3572e7cf1aac9ab15efb6fdc08478304272be1b7df6ed4ee54f9",
-      "templateIndex": 11
+      "templateIndex": 2
     },
     {
       "dataIconName": "externalLinkIcon",
       "extension": "earth",
       "module": "EarthMicroUi",
       "moduleId": "earth",
-      "name": "template-8abfb67c47ad8b6fce1e6d03f351a883131f0a47d21ccaccd0e5a0aa13243b38-12",
-      "path": "icons/earth/template-8abfb67c47ad8b6fce1e6d03f351a883131f0a47d21ccaccd0e5a0aa13243b38-12.svg",
+      "name": "template-8abfb67c47ad8b6fce1e6d03f351a883131f0a47d21ccaccd0e5a0aa13243b38-3",
+      "path": "icons/earth/template-8abfb67c47ad8b6fce1e6d03f351a883131f0a47d21ccaccd0e5a0aa13243b38-3.svg",
       "sha256": "4270166ad0fa933d964178aeffee9db89b133ceffa4044cbb2053492263575a4",
-      "templateIndex": 12
+      "templateIndex": 3
     },
     {
       "dataIconName": "aiCloseIcon",
       "extension": "earth",
       "module": "EarthMicroUi",
       "moduleId": "earth",
-      "name": "template-8842eae920f4b05f383742c8b63e549ba8e3ec54bab08d54e9290ba70104a215-13",
-      "path": "icons/earth/template-8842eae920f4b05f383742c8b63e549ba8e3ec54bab08d54e9290ba70104a215-13.svg",
+      "name": "template-8842eae920f4b05f383742c8b63e549ba8e3ec54bab08d54e9290ba70104a215-4",
+      "path": "icons/earth/template-8842eae920f4b05f383742c8b63e549ba8e3ec54bab08d54e9290ba70104a215-4.svg",
       "sha256": "fc29f227d89288cea89fddd210b84b4514a36ce377a43021ab6facf2e1dd7d24",
-      "templateIndex": 13
+      "templateIndex": 4
     },
     {
       "dataIconName": "closeIcon",
       "extension": "earth",
       "module": "EarthMicroUi",
       "moduleId": "earth",
-      "name": "template-50f3e917e909502bcada30379aea1b916aca2ac466f39156af37705fdfb90911-14",
-      "path": "icons/earth/template-50f3e917e909502bcada30379aea1b916aca2ac466f39156af37705fdfb90911-14.svg",
+      "name": "template-50f3e917e909502bcada30379aea1b916aca2ac466f39156af37705fdfb90911-5",
+      "path": "icons/earth/template-50f3e917e909502bcada30379aea1b916aca2ac466f39156af37705fdfb90911-5.svg",
       "sha256": "193143e888fa0aaf0f993ec2be316f8f02ee3b489c7068db0e3a97d2682b2d29",
-      "templateIndex": 14
+      "templateIndex": 5
     },
     {
       "dataIconName": "aiExpandLessIcon",
       "extension": "earth",
       "module": "EarthMicroUi",
       "moduleId": "earth",
-      "name": "template-31c7df4f890f98461f93dec9d20a606b253dd45e548797be829a1a93b3627b19-15",
-      "path": "icons/earth/template-31c7df4f890f98461f93dec9d20a606b253dd45e548797be829a1a93b3627b19-15.svg",
+      "name": "template-31c7df4f890f98461f93dec9d20a606b253dd45e548797be829a1a93b3627b19-6",
+      "path": "icons/earth/template-31c7df4f890f98461f93dec9d20a606b253dd45e548797be829a1a93b3627b19-6.svg",
       "sha256": "46124ead9d460f719b4a8ba4e6e7712437fded188c26a62d5ccd031cb0473f21",
-      "templateIndex": 15
+      "templateIndex": 6
     },
     {
       "dataIconName": "aiExpandMoreIcon",
       "extension": "earth",
       "module": "EarthMicroUi",
       "moduleId": "earth",
-      "name": "template-a6da8bab75f2c3d0e4ff17addee7de60c077604caacc38b003ab85c633427413-16",
-      "path": "icons/earth/template-a6da8bab75f2c3d0e4ff17addee7de60c077604caacc38b003ab85c633427413-16.svg",
+      "name": "template-a6da8bab75f2c3d0e4ff17addee7de60c077604caacc38b003ab85c633427413-7",
+      "path": "icons/earth/template-a6da8bab75f2c3d0e4ff17addee7de60c077604caacc38b003ab85c633427413-7.svg",
       "sha256": "8de699ec30f45fae49f7088acd6c65ed416345522816b2d3f796085a453406ae",
-      "templateIndex": 16
+      "templateIndex": 7
     },
     {
       "dataIconName": "unfoldIcon",
       "extension": "earth",
       "module": "EarthMicroUi",
       "moduleId": "earth",
-      "name": "template-fb4c0ae30d72760ea430f41a389958fb0df7a4a308c4a54b3731a704031d841e-17",
-      "path": "icons/earth/template-fb4c0ae30d72760ea430f41a389958fb0df7a4a308c4a54b3731a704031d841e-17.svg",
+      "name": "template-fb4c0ae30d72760ea430f41a389958fb0df7a4a308c4a54b3731a704031d841e-8",
+      "path": "icons/earth/template-fb4c0ae30d72760ea430f41a389958fb0df7a4a308c4a54b3731a704031d841e-8.svg",
       "sha256": "746ea8a8ed03372231765871868e2b4a939fdab81e3d19b6529b3049b00127d7",
-      "templateIndex": 17
+      "templateIndex": 8
     },
     {
       "dataIconName": "unfoldedIcon",
       "extension": "earth",
       "module": "EarthMicroUi",
       "moduleId": "earth",
-      "name": "template-094e7f6101e86e55f2801a93efc455e42eaf35294305c9cef09a7486c84070d0-18",
-      "path": "icons/earth/template-094e7f6101e86e55f2801a93efc455e42eaf35294305c9cef09a7486c84070d0-18.svg",
+      "name": "template-094e7f6101e86e55f2801a93efc455e42eaf35294305c9cef09a7486c84070d0-9",
+      "path": "icons/earth/template-094e7f6101e86e55f2801a93efc455e42eaf35294305c9cef09a7486c84070d0-9.svg",
       "sha256": "da922a3173a586bf922a81e502cae1b78d4fe3e8ca6134da34ea7ba66071af94",
-      "templateIndex": 18
+      "templateIndex": 9
     },
     {
       "dataIconName": "copyIcon",
       "extension": "earth",
       "module": "EarthMicroUi",
       "moduleId": "earth",
-      "name": "template-4d0b11e2be59c2525b2f6745cb912e0a36e7b7dbec6292d1e7e2c828ed2e0972-19",
-      "path": "icons/earth/template-4d0b11e2be59c2525b2f6745cb912e0a36e7b7dbec6292d1e7e2c828ed2e0972-19.svg",
+      "name": "template-4d0b11e2be59c2525b2f6745cb912e0a36e7b7dbec6292d1e7e2c828ed2e0972-10",
+      "path": "icons/earth/template-4d0b11e2be59c2525b2f6745cb912e0a36e7b7dbec6292d1e7e2c828ed2e0972-10.svg",
       "sha256": "765ba7f10084ac197674544a4d688b84e96b05fc1c7a2b86e7133c100c2cd11c",
-      "templateIndex": 19
+      "templateIndex": 10
     },
     {
       "dataIconName": "downIcon",
       "extension": "earth",
       "module": "EarthMicroUi",
       "moduleId": "earth",
-      "name": "template-304b3124cf7b0216622f9f043dab271c779203aff2762dfc9870cb7b81debe21-20",
-      "path": "icons/earth/template-304b3124cf7b0216622f9f043dab271c779203aff2762dfc9870cb7b81debe21-20.svg",
+      "name": "template-304b3124cf7b0216622f9f043dab271c779203aff2762dfc9870cb7b81debe21-11",
+      "path": "icons/earth/template-304b3124cf7b0216622f9f043dab271c779203aff2762dfc9870cb7b81debe21-11.svg",
       "sha256": "775bbe3a08b199bca08f3de158d81e31879a2e355c22d7beac2b8682406f8cd7",
-      "templateIndex": 20
+      "templateIndex": 11
     },
     {
       "dataIconName": "upIcon",
       "extension": "earth",
       "module": "EarthMicroUi",
       "moduleId": "earth",
-      "name": "template-428988c4ed8e1fa2c4717efefeda8c09a7e2c6c90611d0e59f121208fadf6153-21",
-      "path": "icons/earth/template-428988c4ed8e1fa2c4717efefeda8c09a7e2c6c90611d0e59f121208fadf6153-21.svg",
+      "name": "template-428988c4ed8e1fa2c4717efefeda8c09a7e2c6c90611d0e59f121208fadf6153-12",
+      "path": "icons/earth/template-428988c4ed8e1fa2c4717efefeda8c09a7e2c6c90611d0e59f121208fadf6153-12.svg",
       "sha256": "e984879f66abd5ff09e4b7471991dd47555f69a87ae09f1e8d2f8dd07885e151",
-      "templateIndex": 21
+      "templateIndex": 12
     },
     {
       "dataIconName": "chatSparkIcon",
       "extension": "earth",
       "module": "EarthMicroUi",
       "moduleId": "earth",
-      "name": "template-97b7910bbd119b5f9ce6f578544ba500f73f59ba01a9607382238c89dcb4e0eb-22",
-      "path": "icons/earth/template-97b7910bbd119b5f9ce6f578544ba500f73f59ba01a9607382238c89dcb4e0eb-22.svg",
+      "name": "template-97b7910bbd119b5f9ce6f578544ba500f73f59ba01a9607382238c89dcb4e0eb-13",
+      "path": "icons/earth/template-97b7910bbd119b5f9ce6f578544ba500f73f59ba01a9607382238c89dcb4e0eb-13.svg",
       "sha256": "164becba617ec84532d3f7ffbffc1428175027ba101fd72a298404a48195f23f",
+      "templateIndex": 13
+    },
+    {
+      "dataIconName": "aiErrorIcon",
+      "extension": "earth",
+      "module": "EarthMicroUi",
+      "moduleId": "earth",
+      "name": "template-cc017b92478635d2867c685899975c4c396e70543b6fa5806f70bb90e3f4e1c6-14",
+      "path": "icons/earth/template-cc017b92478635d2867c685899975c4c396e70543b6fa5806f70bb90e3f4e1c6-14.svg",
+      "sha256": "e013dbd41ba7d30acdd3890952649c6a039f201ff46f4f4d3d617bbf49cb577a",
+      "templateIndex": 14
+    },
+    {
+      "dataIconName": "aiInfoIcon",
+      "extension": "earth",
+      "module": "EarthMicroUi",
+      "moduleId": "earth",
+      "name": "template-2e5139966303fa99a49aaab45c41bb21ffb2ef6a1c0b99d4dae3d2764463bd12-15",
+      "path": "icons/earth/template-2e5139966303fa99a49aaab45c41bb21ffb2ef6a1c0b99d4dae3d2764463bd12-15.svg",
+      "sha256": "60e55eb214b69608ecc3e24f4f311ce734dcecceec474512cc7964721caaabde",
+      "templateIndex": 15
+    },
+    {
+      "dataIconName": "aiWarningIcon",
+      "extension": "earth",
+      "module": "EarthMicroUi",
+      "moduleId": "earth",
+      "name": "template-80990b0b2efc9c39956cb8c72b0e6ed5fa2795542c46d01544414f2f87348714-16",
+      "path": "icons/earth/template-80990b0b2efc9c39956cb8c72b0e6ed5fa2795542c46d01544414f2f87348714-16.svg",
+      "sha256": "04ff76fc9ee470c51726628d961367db4753744f4b6345802b5f391a663eaa18",
+      "templateIndex": 16
+    },
+    {
+      "dataIconName": "severityAlternateIcon",
+      "extension": "earth",
+      "module": "EarthMicroUi",
+      "moduleId": "earth",
+      "name": "template-243b55f19e7b3689a7d0a9cc59417b3eeb929ae52f8cc43e6011a01832f1ecbf-17",
+      "path": "icons/earth/template-243b55f19e7b3689a7d0a9cc59417b3eeb929ae52f8cc43e6011a01832f1ecbf-17.svg",
+      "sha256": "25d7547a997c159d755391d380d15d97624726bc98a7d7bd2c4e403cecc8bf3a",
+      "templateIndex": 17
+    },
+    {
+      "dataIconName": "statusErrorIcon",
+      "extension": "earth",
+      "module": "EarthMicroUi",
+      "moduleId": "earth",
+      "name": "template-ab3d1b5246b55bf99f88692c80a01a1e87cc8889765f558112d71d0c52a61c82-18",
+      "path": "icons/earth/template-ab3d1b5246b55bf99f88692c80a01a1e87cc8889765f558112d71d0c52a61c82-18.svg",
+      "sha256": "6f497ddef409f8214d646615d5d94c8836479c4175adc0a726adecf1b61070c4",
+      "templateIndex": 18
+    },
+    {
+      "dataIconName": "statusInfoIcon",
+      "extension": "earth",
+      "module": "EarthMicroUi",
+      "moduleId": "earth",
+      "name": "template-df295bcd891890e448b31bd919918ef6fb1bb38bfb6fff5eab6d9e1045350086-19",
+      "path": "icons/earth/template-df295bcd891890e448b31bd919918ef6fb1bb38bfb6fff5eab6d9e1045350086-19.svg",
+      "sha256": "a4b40a76d0b5e17213fa809e8b739717aa8ac4eeb07284d556f9f311c52c0a9c",
+      "templateIndex": 19
+    },
+    {
+      "dataIconName": "statusRecommendationBlueIcon",
+      "extension": "earth",
+      "module": "EarthMicroUi",
+      "moduleId": "earth",
+      "name": "template-9807fc204370497868be71703b2ee6d3f9f3a0de262638a9947eceb949bd2979-20",
+      "path": "icons/earth/template-9807fc204370497868be71703b2ee6d3f9f3a0de262638a9947eceb949bd2979-20.svg",
+      "sha256": "ab0287988770534529107378a6eba24a15f059e22b4d68d7c528b6a09532b422",
+      "templateIndex": 20
+    },
+    {
+      "dataIconName": "statusSuccessIcon",
+      "extension": "earth",
+      "module": "EarthMicroUi",
+      "moduleId": "earth",
+      "name": "template-900aa47b52444ca0786a4e53266bd993e18e583cec33ef2d33c74b2224e47305-21",
+      "path": "icons/earth/template-900aa47b52444ca0786a4e53266bd993e18e583cec33ef2d33c74b2224e47305-21.svg",
+      "sha256": "0f1ceae840880721fe11f725cfcc8941ee456ea5ce1dc2fc441640816b505e7d",
+      "templateIndex": 21
+    },
+    {
+      "dataIconName": "statusWarningIcon",
+      "extension": "earth",
+      "module": "EarthMicroUi",
+      "moduleId": "earth",
+      "name": "template-0743a7b03b39f8176ffcbfb6483b175a4cf5d93b9781c619879d3ed3241adc2e-22",
+      "path": "icons/earth/template-0743a7b03b39f8176ffcbfb6483b175a4cf5d93b9781c619879d3ed3241adc2e-22.svg",
+      "sha256": "d744c3b0aed2016edacaa5c1b93cac04193bb5e48e45012e13095562b44ea161",
       "templateIndex": 22
+    },
+    {
+      "dataIconName": "closeIcon",
+      "extension": "earth",
+      "module": "EarthMicroUi",
+      "moduleId": "earth",
+      "name": "template-50f3e917e909502bcada30379aea1b916aca2ac466f39156af37705fdfb90911-24",
+      "path": "icons/earth/template-50f3e917e909502bcada30379aea1b916aca2ac466f39156af37705fdfb90911-24.svg",
+      "sha256": "5f2824a8b4cb290926e504d0b3d8de184a251e21cd92d2d2e49c75cfa37d43e8",
+      "templateIndex": 24
     },
     {
       "dataIconName": null,
@@ -76190,6 +76210,6 @@
   "source": "Google Cloud Console",
   "sourceLock": {
     "path": "source-lock.json",
-    "sha256": "997d5e2a1885b70b615914424cf15b0e8c83fe323a18fb370634451023b95e9e"
+    "sha256": "5528a49ba882cdd010738b626a483e48b88bf731dfb17c49c72838ad6c4b0634"
   }
 }
